@@ -46,7 +46,7 @@ image: /images/Icon_atheist.png
   <a href="./experimentaux.html" style="text-decoration:none;">
     <img src="./images/carousel.png" alt="The Carousel Expérimental" width="260" style="border-radius:12px;">
     <br>
-    <span style="color:#e0b97a; font-weight:bold; font-size:20px;">🎠 Apparaît dans : The Carousel Experimental</span>
+    <span style="color:#e0b97a; font-weight:bold; font-size:20px;">🎠 Apparaît dans : le Carrousel</span>
   </a>
 </div>
 
@@ -85,7 +85,7 @@ L’Athée sait que tous les joueurs sont bons et que les Démons n’existent p
 • Si l'Athée n'est pas en jeu et que le Conteur est exécuté, le Mal gagne.<br>
 • Le Bien perd s’il ne reste que deux joueurs en vie.<br>
 • Le Conteur peut enfreindre n’importe quelle règle du jeu. Il peut tuer un joueur qui a été nommé pour simuler la malédiction d’une <a href="../sv_roles/sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a>, tuer des joueurs la nuit pour faire croire qu’un Démon est présent, donner de fausses informations aux joueurs pour simuler l’ivresse, transformer des rôles la nuit pour laisser penser qu’une <a href="../sv_roles/pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> est en jeu, ou même jouer avec un nombre de Marginaux incorrect. <br>
-• Nous vous invitons à lire ce guide pour mieux vous aider : <a href="../athee.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;"> Comment conter l'Athée</a>
+• Nous vous invitons à lire la fiche détaillée du rôle: <a href="../roles_experimentaux/atheist.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">l'Athée</a>
 </p>
 
 <h2 style="color:#4ea3ff;"><span id="mener-la-partie">2•Comment mener la partie</span></h2>
