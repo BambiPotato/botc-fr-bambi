@@ -84,8 +84,8 @@ L’Athée sait que tous les joueurs sont bons et que les Démons n’existent p
 • Le Bien gagne si le Conteur est exécuté. Tout joueur en vie peut nommer le Conteur, et le Conteur est exécuté si au moins la moitié des joueurs en vie vote contre lui.<br>
 • Si l'Athée n'est pas en jeu et que le Conteur est exécuté, le Mal gagne.<br>
 • Le Bien perd s’il ne reste que deux joueurs en vie.<br>
-• Le Conteur peut enfreindre n’importe quelle règle du jeu. Il peut tuer un joueur qui a été nommé pour simuler la malédiction d’une <a href="../sv_roles/sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a>, tuer des joueurs la nuit pour faire croire qu’un Démon est présent, donner de fausses informations aux joueurs pour simuler l’ivresse, transformer des rôles la nuit pour laisser penser qu’une <a href="../sv_roles/pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> est en jeu, ou même jouer avec un nombre de Marginaux incorrect. <br>
-• Nous vous invitons à lire la fiche détaillée du rôle: <a href="../roles_experimentaux/atheist.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">l'Athée</a>
+• Le Conteur peut enfreindre n’importe quelle règle du jeu. Il peut tuer un joueur qui a été nommé pour simuler la malédiction d’une <a href="./sv_roles/sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a>, tuer des joueurs la nuit pour faire croire qu’un Démon est présent, donner de fausses informations aux joueurs pour simuler l’ivresse, transformer des rôles la nuit pour laisser penser qu’une <a href="./sv_roles/pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> est en jeu, ou même jouer avec un nombre de Marginaux incorrect. <br>
+• Nous vous invitons à lire la fiche détaillée du rôle: <a href="./roles_experimentaux/atheist.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">l'Athée</a>
 </p>
 
 <h2 style="color:#4ea3ff;"><span id="mener-la-partie">2•Comment mener la partie</span></h2>
