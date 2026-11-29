@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Wiki Blood on the Clocktower FR"
-share_title: "Wiki Blood on the Clocktower FRANÇAIS"
-description: "Le Wiki en français : traductions, conseils, rôles et ressources pour jouer et conter à Blood on the Clocktower."
+share_title: "Wiki Blood on the Clocktower en français"
+description: "Wiki Blood on the Clocktower en français : traductions, conseils, rôles et ressources pour jouer et conter à Blood on the Clocktower."
 image: "/images/botcshare.png"
 home_sidebar: true
 ---
