@@ -81,7 +81,7 @@ L’Athée sait que tous les joueurs sont bons et que les Démons n’existent p
 • Si l'Athée n'est pas en jeu et que le Conteur est exécuté, le Mal gagne.<br>
 • Le Bien perd s’il ne reste que deux joueurs en vie.<br>
 • Le Conteur peut enfreindre n’importe quelle règle du jeu. Il peut tuer un joueur qui a été nommé pour simuler la malédiction d’une <a href="../sv_roles/sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a>, tuer des joueurs la nuit pour faire croire qu’un Démon est présent, donner de fausses informations aux joueurs pour simuler l’ivresse, transformer des rôles la nuit pour laisser penser qu’une <a href="../sv_roles/pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> est en jeu, ou même jouer avec un nombre de Marginaux incorrect. <br>
-• Nous vous invitons à lire cet essai pour mieux vous aider : <a href="../athee.html.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Comment Conter l'Athée</a>
+• Nous vous invitons à lire ce guide pour mieux vous aider : <a href="./athee.html.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Comment Conter l'Athée</a>
 </p>
 
 <!-- ===== COMMENT CONTER ===== -->
