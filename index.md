@@ -1364,6 +1364,13 @@ table.roles-grid{ border-spacing:14px; }
       Toulouse avec Board Game Siren
     </a>
   </li>
+  <li>
+    <a href="https://www.meetup.com/the-brain-academy-botc-jeux-de-societe-escape-sorties-sports/"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      Blood on the Clocktower Lyon Meetup
+    </a>
+  </li>
 </ul>
 
 
