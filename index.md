@@ -1243,12 +1243,12 @@ table.roles-grid{ border-spacing:14px; }
     </li>
 
  <li>
-      <a href="https://discord.gg/eD4zvq6RvB" target="_blank"
+      <a href="https://discord.gg/tbJJfqew82" target="_blank"
          style="color:#ffb84d; font-weight:bold; text-decoration:none;">
          Discord 
       </a>
     </li>
-    
+
 
     <li>
       <a href="https://www.youtube.com/@opensesamegames1793" target="_blank"
