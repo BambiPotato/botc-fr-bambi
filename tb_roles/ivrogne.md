@@ -74,7 +74,7 @@ image: /images/Icon_drunk-1.png
 <p class="botc-flavour-text dropcap">
   Le joueur <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> pense être un <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> et n’a aucune idée qu’il est en réalité l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>.
 </p>
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
+<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
   <li>
     Lors de la mise en place, le jeton <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> ne va pas dans le sac.<br>
     À la place, un jeton de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> va dans le sac, et la personne qui le pioche est secrètement l’<a href="./ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a> pour toute la partie.<br>
