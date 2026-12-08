@@ -27,7 +27,7 @@ image: /images/Icon_bootlegger.png
 
 <p style="text-align:center; color:#f5f5f5; font-style:italic; font-size:18px; margin-top:-10px;">
 «  J'ai reçu la toute dernière cargaison du pays,<br>
-une cuvée 🍺 que j'aimerais appeler la "Brouillard de Tumulus".<br>
+une cuvée 🍺 que j'aimerais appeler la « Brouillard de Tumulus ».<br>
 Tu veux goûter ?  »
 </p>
  
@@ -67,8 +67,8 @@ LE CONTREBANDIER permet aux Conteurs d'être créatifs.
 </p>
 
 <ul style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0; list-style-position:inside;">
-  <li>Un « rôle maison » est tout rôle qui a été créé par le Conteur lui-même, ou qui est autrement un rôle non officiel de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
-  <li>Une « règle maison » est toute règle qui a été créée par le Conteur lui-même, ou qui est autrement une règle non officielle de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
+<li>Un « rôle maison » est tout rôle qui a été créé par le Conteur lui-même, ou qui est autrement un rôle non officiel de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
+<li>Une « règle maison » est toute règle qui a été créée par le Conteur lui-même, ou qui est autrement une règle non officielle de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
 </ul>
 
 <!-- ===== COMMENT CONTER ===== -->
@@ -80,15 +80,15 @@ Instruction au Conteur
 </p>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Pour ajouter un rôle maison, imprimez-le sur du papier cartonné et du feutre similaires aux jetons officiels, et utilisez-le normalement. En faisant appel à votre créativité et à vos incroyables compétences sur Photoshop, imprimez l'icône et le texte du rôle sur la feuille de rôles.
+• Pour ajouter un rôle maison, imprimez-le sur du papier cartonné et du feutre similaires aux jetons officiels, et utilisez-le normalement. En faisant appel à votre créativité et à vos incroyables compétences sur Photoshop, imprimez l'icône et le texte du rôle sur la feuille de rôles.
 </p>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Pour ajouter une règle maison, annoncez que le Contrebandier est en jeu et quelle est votre règle maison pour cette partie.
+• Pour ajouter une règle maison, annoncez que le Contrebandier est en jeu et quelle est votre règle maison pour cette partie.
 </p>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Utilisez les jetons de rappel « ? » du Contrebandier si nécessaire.
+• Utilisez les jetons de rappel <strong>« ? »</strong> du Contrebandier si nécessaire.
 </p>
 
 <!-- ===== EXEMPLES ===== -->
@@ -96,15 +96,15 @@ Utilisez les jetons de rappel « ? » du Contrebandier si nécessaire.
 <hr>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Le Conteur a créé un rôle. C'est un Villageois appelé l'« Orthodontiste » et sa capacité est bancale. Personne ne s'amuse et le Conteur est banni de la bonne société.
+• Le Conteur a créé un rôle. C'est un Villageois appelé l'« Orthodontiste » et sa capacité est bancale. Personne ne s'amuse et le Conteur est banni de la bonne société.
 </p>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Le Conteur a créé un rôle. C'est un Démon appelé le « Barrow Fog », et sa capacité est : « Chaque nuit*, choisissez 2 joueurs en vie : ils meurent, mais sont enregistrés comme vivants pendant la journée. » Tous les joueurs s'amusent, le rôle fonctionne si bien que TPI le déclare meilleur rôle de tous les temps et l'imprime en tant que rôle officiel dans une future extension, une statue du créateur du « Barrow Fog » est érigée à Sydney, en Australie, et la paix dans le monde est atteinte.
+• Le Conteur a créé un rôle. C'est un Démon appelé le « Brouillard de Tumulus  », et sa capacité est : « Chaque nuit*, choisissez 2 joueurs en vie : ils meurent, mais sont enregistrés comme vivants pendant la journée. » Tous les joueurs s'amusent, le rôle fonctionne si bien que TPI le déclare meilleur rôle de tous les temps et l'imprime en tant que rôle officiel dans une future extension, une statue du créateur du « Brouillard de Tumulus  » est érigée à Sydney, en Australie, et la paix dans le monde est atteinte.
 </p>
 
 <p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
-Le Conteur annonce que le Contrebandier est en jeu, et que la règle du Contrebandier est : « Les joueurs morts obtiennent un jeton de vote supplémentaire s'ils évaluent favorablement <strong>Blood on the Clocktower</strong> sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. » Plus tard dans la partie, Julian et Sarah meurent et publient une critique acerbe sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. Ils n'obtiennent pas leur deuxième jeton de vote, mais ils se sentent bien dans leur peau, et c'est le plus important.
+• Le Conteur annonce que le Contrebandier est en jeu, et que la règle du Contrebandier est : « Les joueurs morts obtiennent un jeton de vote supplémentaire s'ils évaluent favorablement <strong>Blood on the Clocktower</strong> sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. » Plus tard dans la partie, Julian et Sarah meurent et publient une critique acerbe sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. Ils n'obtiennent pas leur deuxième jeton de vote, mais ils se sentent bien dans leur peau, et c'est le plus important.
 </p>
 
 
