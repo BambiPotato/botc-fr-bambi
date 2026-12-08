@@ -32,6 +32,10 @@ Les rôles expérimentaux du <strong>Carrousel</strong> ouvrent la porte à de n
 Pensés pour les joueurs et Conteurs aguerris, ces rôles repoussent les limites de <em>Blood on the Clocktower</em> et invitent à explorer des expériences de jeu aussi surprenantes que captivantes.
 </p>
 
+<div class="botc-note">
+<strong>À NOTER :</strong> Dans le coffret physique de l'extension Carrousel, seul le <a href="./loric_roles/stormcatcher.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Chasseur d’orages</a> est inclus ; les autres <a href="./loric.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Loric</a> n'y sont pas présents (contrairement à la version en ligne).
+</div>
+
 <style>
 /* Effet Loupe pour l'image cliquable du PDF */
 .img-zoom-effect { width: 100%; height: auto; object-fit: contain; transition: transform 0.3s ease, filter 0.3s ease; }
