@@ -100,7 +100,7 @@ Les Loric sont des rôles pour le Conteur. Il s'agit davantage de règles spéci
 </p>
 
 <div class="botc-note">
-<strong>À NOTER :</strong> L'extension Carrousel n'inclut pas les <a href="./loric.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Lorics</a>. Seul le <a href="./loric_roles/bootlegger.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Contrebandier</a> est présent dans cette extension.
+<strong>À NOTER :</strong> L'extension Carrousel n'inclut pas les <a href="./loric.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Loric</a>. En boutique en ligne et en version physique, elle contient uniquement le <a href="./loric_roles/bootlegger.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Contrebandier</a>.
 </div>
 
 
