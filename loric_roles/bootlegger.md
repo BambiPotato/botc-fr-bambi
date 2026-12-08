@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Contrebandier 
-description: Ce script contient des rôles ou des règles faits maison.
+description: Ce script contient des rôles ou des règles maison.
 image: /images/Icon_bootlegger.png
 ---
 
@@ -59,8 +59,8 @@ Tu veux goûter ?  »
 ##  <span style="color:#7fd1ae;">Résumé</span>
 <hr class="loric">
 
-<p style="text-align:left; color:#f5f5f5; font-weight:bold; font-size:20px; margin-top:-10px;">
-«Ce script contient des rôles ou des règles faits maison. »
+<p style="text-align:left; color:#f5f5f5; font-weight:bold; font-size:20px; margin-top:-00px;">
+«Ce script contient des rôles ou des règles maison. »
 </p>
 
 <p class="botc-flavour-text dropcap">
