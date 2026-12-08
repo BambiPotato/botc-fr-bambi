@@ -54,60 +54,64 @@ Tu veux goûter ?  »
 
 
 
-
-
-##  <span style="color:#7fd1ae;">Résumé</span>
+<!-- ===== RESUME ===== -->
+<h2 style="color:#7fd1ae;">Résumé</h2>
 <hr class="loric">
 
-<p style="text-align:left; color:#f5f5f5; font-weight:bold; font-size:20px; margin-top:-00px;">
-«Ce script contient des rôles ou des règles maison. »
+<p style="text-align:left; color:#f5f5f5; font-weight:bold; font-size:20px; margin:0 0 8px 0; padding-left:0;">
+« Ce script contient des rôles ou des règles maison. »
 </p>
 
-<p class="botc-flavour-text dropcap">
-Ajoutez le Contrebandier pour inclure des rôles ou des règles faits maison.
+<p class="botc-flavour-text dropcap" style="margin:0; color:#f5f5f5; font-size:20px; line-height:1.7;">
+LE CONTREBANDIER permet aux Conteurs d'être créatifs.
 </p>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:0px;">
-<li>Le Contrebandier permet aux Conteurs d'utiliser des rôles créés par eux mêmes ou par d'autres qui ne sont pas des rôles officiels, ou leur permet d'utiliser des règles non officielles dans la partie.</li>
-<li>S'il y a des rôles faits maison sur la feuille de rôle, ou des règles faits maison en vigueur, le Conteur explique à tous les joueurs de quoi il s'agit avant le début de la partie.</li>
-<li>Le Contrebandier est conçu pour être utilisé uniquement dans l'application officielle.</li>
-<li>Le <strong>Contrebandier</strong> est conçu pour les scripts expérimentaux et les adaptations dans l’application officielle.</li>
-<li>Le Contrebandier, malgré de nombreuses affirmations contraires, a battu <a href="https://wiki.bloodontheclocktower.com/Bootlegger" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;"> “Homebrewy McHomebrewface”</a>, « le choix du peuple », lors d'un sondage très disputé pour décider du nom du Loric.</li>
+<ul style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0; list-style-position:inside;">
+  <li>Un « rôle maison » est tout rôle qui a été créé par le Conteur lui-même, ou qui est autrement un rôle non officiel de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
+  <li>Une « règle maison » est toute règle qui a été créée par le Conteur lui-même, ou qui est autrement une règle non officielle de <strong>Blood on the Clocktower</strong>. Cela peut être n'importe quoi.</li><br>
 </ul>
 
+<!-- ===== COMMENT CONTER ===== -->
+<h2 style="color:#7fd1ae;">Comment conter ce rôle</h2>
+<hr>
 
-
-##  <span style="color:#7fd1ae;">Comment Conter</span>
-
----
-
-<p class="botc-flavour-text dropcap">
-Instructions au Conteur
+<p class="botc-flavour-text dropcap" style="margin:0; color:#f5f5f5; font-size:20px; line-height:1.7;">
+Instruction au Conteur
 </p>
 
-<p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-Au début de la partie, s'il y a des rôles faits maison sur la feuille de rôle ou si vous utilisez des règles faites maison, annoncez que le Contrebandier est en jeu et informez le groupe de tous les rôles faits maison et/ou règles que vous utilisez dans cette partie.
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Pour ajouter un rôle maison, imprimez-le sur du papier cartonné et du feutre similaires aux jetons officiels, et utilisez-le normalement. En faisant appel à votre créativité et à vos incroyables compétences sur Photoshop, imprimez l'icône et le texte du rôle sur la feuille de rôles.
 </p>
 
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Pour ajouter une règle maison, annoncez que le Contrebandier est en jeu et quelle est votre règle maison pour cette partie.
+</p>
 
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Utilisez les jetons de rappel « ? » du Contrebandier si nécessaire.
+</p>
 
-##  <span style="color:#7fd1ae;">Exemples</span>
+<!-- ===== EXEMPLES ===== -->
+<h2 style="color:#7fd1ae;">Exemples</h2>
+<hr>
 
----
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Le Conteur a créé un rôle. C'est un Villageois appelé l'« Orthodontiste » et sa capacité est bancale. Personne ne s'amuse et le Conteur est banni de la bonne société.
+</p>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:0px;">
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Le Conteur a créé un rôle. C'est un Démon appelé le « Barrow Fog », et sa capacité est : « Chaque nuit*, choisissez 2 joueurs en vie : ils meurent, mais sont enregistrés comme vivants pendant la journée. » Tous les joueurs s'amusent, le rôle fonctionne si bien que TPI le déclare meilleur rôle de tous les temps et l'imprime en tant que rôle officiel dans une future extension, une statue du créateur du « Barrow Fog » est érigée à Sydney, en Australie, et la paix dans le monde est atteinte.
+</p>
 
-<li>La feuille de rôle contient le rôle fait maison le Paysan. Le Conteur annonce que le Contrebandier est en jeu puis explique le fonctionnement du Paysan.</li><br>  
-
-<li>Le Conteur utilise une règle faite maison ou une règle maison. Le Conteur annonce que le Contrebandier est en jeu et explique en quoi consiste cette règle faite maison et la manière dont elle affectera la partie.</li>
-
-</ul>
+<p style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:0; padding-left:0;">
+Le Conteur annonce que le Contrebandier est en jeu, et que la règle du Contrebandier est : « Les joueurs morts obtiennent un jeton de vote supplémentaire s'ils évaluent favorablement <strong>Blood on the Clocktower</strong> sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. » Plus tard dans la partie, Julian et Sarah meurent et publient une critique acerbe sur <a href="https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower" target="_blank" rel="noopener noreferrer" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Board Game Geek</a>. Ils n'obtiennent pas leur deuxième jeton de vote, mais ils se sentent bien dans leur peau, et c'est le plus important.
+</p>
 
 
 <hr class="loric">
 
 
-<p style="text-align:left; font-size:18px; margin-top:20px;">
+<p style="text-align:left; font-size:18px; margin-top:00px;">
 • <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
 • <a href="../loric.html" style="color:#7fd1ae; font-weight:bold; text-decoration:none;">Retour aux rôles Loric</a>
 </p>
