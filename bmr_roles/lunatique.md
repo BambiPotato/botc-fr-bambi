@@ -29,7 +29,7 @@ image: /images/Icon_lunatic.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
   </li>
   <li><strong>Artiste :</strong> Aidan Roberts</li>
   <li>
@@ -129,7 +129,7 @@ Vous pouvez faire croire au Lunatique qu’il s’agit d’un Démon différent 
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Le <strong>Lunatique</strong> est un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> unique en son genre : il pousse un joueur bon à croire qu’il joue pour le mal, avant de découvrir que la réalité ne correspond pas à cette croyance. Heureusement, ce sont justamente ces incohérences dans votre histoire de Démon qui vous aideront à déterminer si vous êtes réellement maléfique ou non !<br> Dans la plupart des cas, il vaut mieux partir du principe que vous êtes bien le Démon, et ne commencer à en douter que si quelque chose ne semble pas cohérent. Par exemple :
+• Le <strong>Lunatique</strong> est un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> unique en son genre : il pousse un joueur bon à croire qu’il joue pour le mal, avant de découvrir que la réalité ne correspond pas à cette croyance. Heureusement, ce sont justamente ces incohérences dans votre histoire de Démon qui vous aideront à déterminer si vous êtes réellement maléfique ou non !<br> Dans la plupart des cas, il vaut mieux partir du principe que vous êtes bien le Démon, et ne commencer à en douter que si quelque chose ne semble pas cohérent. Par exemple :
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -157,7 +157,7 @@ Vous pouvez faire croire au Lunatique qu’il s’agit d’un Démon différent 
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Si vous pensez être le Lunatique, dites-le au groupe dès que possible. Plus vite vous cesserez de jouer involontairement pour l’équipe du Mal et commencerez à jouer pour le Bien, plus vite vous pourrez recouper toutes vos informations.<br> Lorsque le village croit que vous êtes le Lunatique, il devient également plus facile de déterminer le bon nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> en jeu, et les fausses informations que vous avez données jusque-là peuvent être réinterprétées.
+• Si vous pensez être le Lunatique, dites-le au groupe dès que possible. Plus vite vous cesserez de jouer involontairement pour l’équipe du Mal et commencerez à jouer pour le Bien, plus vite vous pourrez recouper toutes vos informations.<br> Lorsque le village croit que vous êtes le Lunatique, il devient également plus facile de déterminer le bon nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> en jeu, et les fausses informations que vous avez données jusque-là peuvent être réinterprétées.
 </p>
 
 <h2 style="color:#4ea3ff;">Bluffer le Lunatique</h2>
@@ -215,7 +215,7 @@ Vous pouvez faire croire au Lunatique qu’il s’agit d’un Démon différent 
 
 <p style="text-align:left; font-size:18px; margin-top:00px;">
 • <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
-• <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
+• <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
 • <a href="../bmr.html" style="color:#ffa64d; font-weight:bold; text-decoration:none;">Retour à Bad Moon Rising</a>
 </p>
 
