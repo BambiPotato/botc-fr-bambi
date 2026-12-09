@@ -171,9 +171,11 @@ Nous vous recommandons de ne jamais tuer le Bricoleur si cela met un terme à la
 • Si vous bluffez en prétendant être le <strong>Bricoleur</strong> et que le véritable <strong>Bricoleur</strong> commence à vous lancer des regards insistants, il est probablement temps de changer de bluff.<br> Si le Conteur décide de faire mourir le véritable <strong>Bricoleur</strong> en pleine journée — ce qu’il pourrait faire <em>(mais ne devrait généralement pas faire)</em> — cela confirmera qu’il est bien le <strong>Bricoleur</strong> et que vous mentez.<br> Prévoyez donc toujours un plan de secours.
 </p>
 
+
 <hr class="explication">
 
-<p style="text-align:left; font-size:18px; margin-top:20px;">
+
+<p style="text-align:left; font-size:18px; margin-top:00px;">
    <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
    <a href="../bmr.html" style="color:#ffa64d; font-weight:bold; text-decoration:none;">Retour à Bad Moon Rising</a>
