@@ -192,11 +192,11 @@ Vous pouvez faire croire au Lunatique qu’il s’agit d’un Démon différent 
 
 <hr class="explication">
 
-<h2 style="color:#4ea3ff; font-size:22px; margin-top:00px;">
+<h2 style="color:#4ea3ff; font-size:22px; margin-top:0px;">
   🧞 Jinx lié
 </h2>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
+<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:0px;">
   <li>
     🧞
     <img src="../images/Icon_mathematician.png" alt="Mathématicien" width="24"
@@ -206,7 +206,7 @@ Vous pouvez faire croire au Lunatique qu’il s’agit d’un Démon différent 
     Le <a href="../sv_roles/mathematicien.html"
        style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Mathématicien</a> apprend
     si le <a href="../bmr_roles/lunatique.html"
-       style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lunatique</aattaque des joueurs
+       style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lunatique</a> attaque des joueurs
     différents de ceux attaqués par le vrai Démon.
   </li>
 </ul>
