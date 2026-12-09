@@ -29,7 +29,7 @@ image: /images/Icon_moonchild.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
     Marginal
     </a>
   </li>
@@ -156,7 +156,7 @@ Cette fois-ci, la <strong>Sélénite</strong> choisit la <a href="./commere.html
 <hr>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Essayez d’éviter de mourir si vous le pouvez ! Même si vous êtes un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, vous faites toujours partie de l’équipe du bien, et dans Bad Moon Rising, les joueurs bons ne sont pas toujours très nombreux.<br> C’est d’autant plus vrai pour vous, puisque le joueur supplémentaire qui meurt à cause de votre capacité doit obligatoirement être bon : vous ne pouvez donc même pas espérer emporter un joueur maléfique avec vous.<br> Bluffer un rôle difficile à tuer (comme le <a href="./fou.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fou du roi</a> ou le <a href="./brute.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Gros bras</a>) est une bonne option pour éviter d’attirer l’attention du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>, surtout si vous révélez discrètement votre véritable rôle à quelques joueurs bons afin qu’ils évitent de vous exécuter.<br> Vous pouvez également ne rien révéler du tout jusqu’au moment où cela devient indispensable, afin de rester en sécurité.
+• Essayez d’éviter de mourir si vous le pouvez ! Même si vous êtes un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, vous faites toujours partie de l’équipe du bien, et dans Bad Moon Rising, les joueurs bons ne sont pas toujours très nombreux.<br> C’est d’autant plus vrai pour vous, puisque le joueur supplémentaire qui meurt à cause de votre capacité doit obligatoirement être bon : vous ne pouvez donc même pas espérer emporter un joueur maléfique avec vous.<br> Bluffer un rôle difficile à tuer (comme le <a href="./fou.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fou du roi</a> ou le <a href="./brute.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Gros bras</a>) est une bonne option pour éviter d’attirer l’attention du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>, surtout si vous révélez discrètement votre véritable rôle à quelques joueurs bons afin qu’ils évitent de vous exécuter.<br> Vous pouvez également ne rien révéler du tout jusqu’au moment où cela devient indispensable, afin de rester en sécurité.
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -211,6 +211,6 @@ Cette fois-ci, la <strong>Sélénite</strong> choisit la <a href="./commere.html
 
 <p style="text-align:left; font-size:18px; margin-top:00px;">
 • <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
-• <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
+• <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
 • <a href="../bmr.html" style="color:#ffa64d; font-weight:bold; text-decoration:none;">Retour à Bad Moon Rising</a>
 </p>
