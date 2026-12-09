@@ -70,7 +70,7 @@ Chaque script <strong>Teensyville</strong> contient :
 
 <ul style="color:#5C2E1F; font-size:18px; line-height:1.7;">
   <li><span style="color:#5C2E1F; font-weight:bold;">6</span> <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a></li>
-  <li><span style="color:#5C2E1F; font-weight:bold;">2</span> <a href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a></li>
+  <li><span style="color:#5C2E1F; font-weight:bold;">2</span> <a href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a></li>
   <li><span style="color:#5C2E1F; font-weight:bold;">2</span> <a href="./sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a></li>
   <li><span style="color:#5C2E1F; font-weight:bold;">2</span> <a href="./demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démons</a></li>
 </ul>
