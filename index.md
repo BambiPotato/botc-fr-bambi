@@ -563,7 +563,7 @@ table.roles-grid{ border-spacing:14px; }
 
       <!-- Marginaux -->
       <td style="width:50%; text-align:center; padding:12px; background:rgba(0,0,0,0.45); border:1px solid #b58b52; border-radius:12px;">
-        <a href="./etrangers.html" style="text-decoration:none; display:inline-block;">
+        <a href="./marginaux.html" style="text-decoration:none; display:inline-block;">
           <img src="./images/Generic_outsider.png" alt="Étrangers" width="240" style="border-radius:12px;">
           <div style="margin-top:8px; color:#4ea3ff; font-weight:bold; font-size:20px;">Marginaux</div>
         </a>
