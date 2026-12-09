@@ -89,7 +89,7 @@ Je ne voudrais pas que tu attrapes la mort. Ça me tuerait »
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
 <li>Lors de la première nuit, la <strong>Grand-mère</strong> apprend qui est son <strong>Petit-enfant</strong> : <br>un joueur bon avec un rôle de 
 <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>
-ou de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.</li><br>
+ou de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.</li><br>
 <li>Le <strong>Petit-enfant</strong> n’apprend pas qu’il a une Grand-mère.</li><br>
 <li>Si le <span style="color:#d45b5b; font-weight:bold;">Démon</span> tue le <strong>Petit-enfant</strong>,
 la <strong>Grand-mère</strong> meurt également.</li><br>
