@@ -151,7 +151,7 @@ image: /images/logogold.png
 </p>
 <blockquote>
   ❌ « <a href="./tb_roles/empathique.html" style="color:#0a3871; font-weight:bold; text-decoration:none;">L’Empathe</a> voulait savoir… »<br>
-  ✅ « Cédric voulait savoir… »
+  ✅ « Cédric voulait savoir… » 
 </blockquote>
 
 <h3>Empêcher les discussions prématurées</h3>
@@ -323,7 +323,7 @@ image: /images/logogold.png
   Choisissez des rôles qui se complètent bien (par exemple une 
   <a href="./sv_roles/pithag.html" style="color:#a82020; font-weight:bold;">Guenaude</a>, un 
   <a href="./tb_roles/saint.html" style="color:#0a3871; font-weight:bold;">Saint</a>, une 
-  <a href="./sv_roles/jumeaumalefique.html" style="color:#a82020; font-weight:bold;">Jumelle Maléfique</a>, un 
+  <a href="./sv_roles/jumeaumalefique.html" style="color:#a82020; font-weight:bold;">Jumelle maléfique</a>, un 
   <a href="./bmr_roles/aubergiste.html" style="color:#0a3871; font-weight:bold;">Aubergiste</a>…), 
   puis utilisez 
   <a href="https://script.bloodontheclocktower.com" target="_blank" rel="noopener noreferrer" style="color:#5C2E1F; font-weight:bold;">l'Outil de Script</a> 
@@ -353,7 +353,7 @@ image: /images/logogold.png
   Cherchez la cohérence et la transparence.
 </p>
 
-<h3>Découvrir Teensyville</h3>
+<h3>Découvrir le petit village de Teensyville</h3>
 <p>
   Format 5–6 joueurs, idéal pour les soirées rapides et l’initiation. 
   L'Outil de Script le gère très bien.
@@ -419,7 +419,7 @@ image: /images/logogold.png
 
 <h3>Dédramatiser la mort et les erreurs</h3>
 <p>
-  Mourir n’est pas perdre : les morts participent encore. 
+  Mourir n’est pas la fin : les morts participent encore. 
   Chaque erreur est une étape d’apprentissage.
 </p>
 
