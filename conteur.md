@@ -5,7 +5,7 @@ description: Votre rôle est de faire tourner la partie sans accroc, tout en gar
 image: /images/logogold.png
 ---
 
-<p align="left">
+<p align="left" id="top">
   <a href="/botc-fr-bambi/">
     <img src="images/logogold.png" alt="Accueil BotC FR" width="300">
   </a>
@@ -14,8 +14,9 @@ image: /images/logogold.png
 <!-- STYLE GLOBAL POUR HARMONISATION -->
 <style>
   h2 { color:#5C2E1F !important; margin-top:45px; }
-  h3 { color:#5C2E1F!important; margin-top:32px; }
-  ol li a { color:#ed4a76a!important; }
+  h3 { color:#5C2E1F !important; margin-top:32px; }
+  p, ul, ol, blockquote { font-size:20px; line-height:1.7; }
+  ol li a { color:#5C2E1F !important; font-weight:bold; text-decoration:none; }
   hr.section { border:0; border-top:1px solid #4a3e2a; margin:30px 0; }
 </style>
 
@@ -27,7 +28,7 @@ image: /images/logogold.png
    <span style="color:#5C2E1F;">Rôle du Conteur</span>
 </h1>
 
-<p style="text-align:center; color:#5C2E1F; font-style:italic; font-size:18px; margin-top:-10px;">
+<p style="text-align:center; color:#5C2E1F; font-style:italic; font-size:20px; margin-top:-10px;">
   « Celui qui tisse les fils du destin, et veille à ce que chaque partie reste magique. »
 </p>
 
@@ -51,19 +52,20 @@ image: /images/logogold.png
 <h2 id="section-1">1. Faire fonctionner les choses en douceur</h2>
 
 <p>
-  En tant que <span style="color:#5C2E1F; font-weight:bold;">Conteur</span>, votre rôle est de faire tourner la partie sans accroc, tout en gardant la fluidité et la magie du jeu.
+  En tant que <span style="color:#5C2E1F; font-weight:bold;">Conteur</span>, votre rôle est de faire tourner la partie sans accroc, tout en gardant la fluidité et la magie du jeu.<br>
   Votre objectif n’est pas seulement de faire respecter les règles, mais aussi de vous assurer que chaque joueur et chaque joueuse vit une expérience mémorable, cohérente et amusante.
 </p>
 
 <h3>Mettre fin à la partie au bon moment</h3>
 <p>
-  Vous pouvez déclarer la fin du jeu <strong>dès qu’une victoire est certaine</strong> pour une équipe.
-  Par exemple, si tous les joueurs restants sont <span style="color:red;">Maléfiques</span>, alors le <span style="color:blue;">Bien</span> ne peut plus nominer le <span style="color:red;">Démon</span> : le <span style="color:red;">Mal</span> gagne.
+  Vous pouvez déclarer la fin de la partie <strong>dès qu’une victoire est certaine</strong> pour une équipe.<br>
+  Par exemple, si tous les joueurs en vie sont <span style="color:#a82020; font-weight:bold;">Maléfiques</span>, alors aucun joueur <span style="color:#0a3871; font-weight:bold;">Bon</span> ne peut nommer le <span style="color:#a82020; font-weight:bold;">Démon</span> : le <span style="color:#a82020; font-weight:bold;">Mal</span> gagne.
 </p>
+
 <p>
   Souvent, lorsqu’il reste <strong>quatre joueurs en vie</strong>, et que les bons exécutent quelqu’un qui n’est pas maléfique, vous pouvez <strong>terminer la partie immédiatement</strong>.
-  S’il ne reste plus que trois joueurs ensuite, le <span style="color:red;">Démon</span> tuera l’un d’eux pendant la nuit — ce qui rendrait la suite automatique.
-  <br>Mais attention : si un <a href="./tb_roles/moine.html" style="color:blue;">Moine</a> ou un <a href="./tb_roles/soldat.html" style="color:blue;">Soldat</a> est encore en vie, le <span style="color:red;">Démon</span> pourrait échouer à tuer cette nuit-là, entraînant une journée supplémentaire.
+  S’il ne reste plus que trois joueurs ensuite, le <span style="color:#a82020; font-weight:bold;">Démon</span> tuera l’un d’eux pendant la nuit — ce qui rendrait la suite automatique.
+  <br>Mais attention : si un <a href="./tb_roles/moine.html" style="color:#0a3871; font-weight:bold;">Moine</a> ou un <a href="./tb_roles/soldat.html" style="color:#0a3871; font-weight:bold;">Soldat</a> est encore en vie, le <span style="color:#a82020; font-weight:bold;">Démon</span> pourrait échouer à tuer cette nuit-là, entraînant une journée supplémentaire.
 </p>
 <p>
   Utilisez votre <strong>jugement de Conteur</strong> : si une possibilité de retournement existe, même infime, laissez la partie continuer.
@@ -74,21 +76,21 @@ image: /images/logogold.png
   Pendant la nuit, lorsque quelqu’un fait un choix, <strong>confirmez-le avec un geste clair</strong> (pointez du doigt vers la cible).
   Si le geste est ambigu, <strong>déplacez-vous</strong> vers le joueur visé, <strong>pointez clairement</strong>, puis attendez un hochement de tête pour valider.
   Hochez la tête en retour pour confirmer votre compréhension.
-  <br> Cette simple habitude évite les malentendus qui peuvent tout gâcher.
+  <br>Cette simple habitude évite les malentendus qui peuvent tout gâcher.
 </p>
 
 <h3>Se déplacer discrètement la nuit</h3>
 <p>
   Vos mouvements peuvent révéler des indices sans que vous le vouliez.
-  Variez vos déplacements, faites parfois des pas “gratuits”, changez de rythme. 
-  Ainsi, les joueurs et les joueuses ne pourront pas relier un bruit ou un mouvement à une action précise, ni <strong>déduire la position du Démon </strong>.
+  Variez vos déplacements, faites parfois des pas « gratuits », changez de rythme. 
+  Ainsi, les joueurs et les joueuses ne pourront pas relier un bruit ou un mouvement à une action précise, ni <strong>déduire la position du Démon</strong>.
 </p>
 
 <h3>Manipuler les jetons du Grimoire</h3>
 <p>
   Vous devriez souvent déplacer des jetons (par exemple quand une 
-  <a href="./tb_roles/mercenaire.html" style="color:blue;">Pourfendeuse</a> ou un 
-  <a href="./sv_roles/jongleur.html" style="color:blue;">Jongleur</a> agit).
+  <a href="./tb_roles/mercenaire.html" style="color:#0a3871; font-weight:bold;">Pourfendeuse</a> ou un 
+  <a href="./sv_roles/jongleur.html" style="color:#0a3871; font-weight:bold;">Jongleur</a> agit).
   Quand un joueur maléfique bluffe en prétendant être l’un ou l’une d’entre eux, 
   <strong>faites semblant</strong> de manipuler les mêmes jetons. Ainsi, même les joueurs experts ne pourront pas déceler un bluff à vos gestes.
 </p>
@@ -130,7 +132,7 @@ image: /images/logogold.png
   Deux options :
 </p>
 <ul>
-  <li>Replongez tout le monde “dans le sommeil” et réveillez uniquement le joueur concerné,</li>
+  <li>Replongez tout le monde « dans le sommeil » et réveillez uniquement le joueur concerné,</li>
   <li>ou expliquez-lui la résolution au matin.</li>
 </ul>
 <p>Si l’erreur est réparable, faites-le : mieux vaut un petit ajustement qu’une injustice.</p>
@@ -148,21 +150,21 @@ image: /images/logogold.png
   <br>Exemples :
 </p>
 <blockquote>
-  ❌ « <a href="./tb_roles/empathique.html" style="color:blue; text-decoration:none;">L’Empathe</a> voulait savoir… »<br>
+  ❌ « <a href="./tb_roles/empathique.html" style="color:#0a3871; font-weight:bold; text-decoration:none;">L’Empathe</a> voulait savoir… »<br>
   ✅ « Cédric voulait savoir… »
 </blockquote>
 
 <h3>Empêcher les discussions prématurées</h3>
 <p>
-  Avant la première nuit, rappelez de <strong>ne pas révéler son rôle</strong> : le <span style="color:red;">Démon</span> n’a pas encore ses bluffs.
-  Si besoin, utilisez un <span style="color:#b58b52;">Légendaire</span> (ex. <a href="./legendaire_roles/hellslibrarian.html" style="color:#b58b52; text-decoration:none;"><strong>Bibliothécaire de l’Enfer</strong></a>) pour l’interdire en jeu.
+  Avant la première nuit, rappelez de <strong>ne pas révéler son rôle</strong> : le <span style="color:#a82020; font-weight:bold;">Démon</span> n’a pas encore ses bluffs.
+  Si besoin, utilisez un <span style="color:#8c6228; font-weight:bold;">Légendaire</span> (ex. <a href="./legendaire_roles/hellslibrarian.html" style="color:#8c6228; text-decoration:none;"><strong>Bibliothécaire de l’Enfer</strong></a>) pour l’interdire en jeu.
 </p>
 
 <h3>Silence pendant la nuit</h3>
 <p>
   La nuit doit rester silencieuse. Si quelqu’un commente ses actions à voix haute, 
-  cela ruine les bluffs des <span style="color:red;">Maléfiques</span>. 
-  Rappelez la règle avec bienveillance ou utilisez un <a href="./legendaire.html" style="color:#b58b52;">Légendaire</a> si nécessaire.
+  cela ruine les bluffs des <span style="color:#a82020; font-weight:bold;">Maléfiques</span>. 
+  Rappelez la règle avec bienveillance ou utilisez un <a href="./legendaire.html" style="color:#8c6228; font-weight:bold;">Légendaire</a> si nécessaire.
   Cependant, les joueurs et les joueuses peuvent tout à fait chanter et détendre l'atmosphère.
 </p>
 
@@ -172,7 +174,7 @@ image: /images/logogold.png
   et éviter les clans entre vétérans et nouveaux joueurs.
 </p>
 
-<h3> Relire les rôles en jeu</h3>
+<h3>Relire les rôles en jeu</h3>
 <p>
   Profitez des temps calmes pour relire les jetons présents : 
   mieux comprendre les interactions rend la partie plus fluide.
@@ -191,22 +193,22 @@ image: /images/logogold.png
   À vous le rythme, l’ambiance et les émotions.
 </p>
 
-<h3> Rendre les exécutions mémorables</h3>
+<h3>Rendre les exécutions mémorables</h3>
 <p>
   Juste avant une exécution, demandez : <em>« Comment veux-tu mourir ? »</em> 
   Puis narrez brièvement la scène avec un ton léger (évitez le morbide).
 </p>
 
-<h3> Raconter l’histoire</h3>
+<h3>Raconter l’histoire</h3>
 <p>
   Une phrase d’ambiance suffit, mais vous pouvez improviser davantage si vous aimez. 
   L’important est de garder le rythme.
 </p>
 
-<h3> Ne jamais briser les règles</h3>
+<h3>Ne jamais briser les règles</h3>
 <p>
-  N’inventez pas des morts “pour le fun” ni un démon “absent”. 
-  Les <span style="color:blue;">Bons</span> s’appuient sur une logique. 
+  N’inventez pas des morts « pour le fun » ni un démon « absent ». 
+  Les <span style="color:#0a3871; font-weight:bold;">Bons</span> s’appuient sur une logique. 
   Pour varier, utilisez les nombreux rôles officiels et communautaires, pas l’arbitraire.
 </p>
 
@@ -216,14 +218,14 @@ image: /images/logogold.png
   Leur stratégie leur appartient et fait la richesse du jeu.
 </p>
 
-<h3> Gérer les comportements négatifs</h3>
+<h3>Gérer les comportements négatifs</h3>
 <p>
   Si quelqu’un parle sèchement ou domine trop, prenez-la ou prenez-le à part, 
   expliquez calmement que le comportement peut gêner. 
   On critique l’attitude, pas le joueur.
 </p>
 
-<h3> Les comportements inacceptables</h3>
+<h3>Les comportements inacceptables</h3>
 <ul>
   <li>Insultes, moqueries, agressions verbales</li>
   <li>Menaces, chantage émotionnel, humiliation</li>
@@ -251,7 +253,7 @@ image: /images/logogold.png
   Ne faites pas taire un seul joueur : faites taire le groupe un instant, puis redonnez la parole équitablement.
 </p>
 
-<h3> Prolonger le plaisir jusqu’au bout</h3>
+<h3>Prolonger le plaisir jusqu’au bout</h3>
 <p>
   Essayez d’amener la partie jusqu’au <strong>dernier jour</strong> (trois survivants, un vote décisif) : tension et souvenirs garantis.
 </p>
@@ -261,16 +263,16 @@ image: /images/logogold.png
   Vous pouvez équilibrer subtilement :
 </p>
 <ul>
-  <li>Si le <span style="color:red;">Mal</span> écrase : glissez parfois une vraie info à un <a href="./tb_roles/ivrogne.html" style="color:blue;">Ivrogne</a>, 
-      ou rendez visible qu’une <a href="./tb_roles/espion.html" style="color:red;">Espionne</a> exécutée était bien ce rôle.</li>
-  <li>Si le <span style="color:blue;">Bien</span> domine : brouillez un peu (fausses pistes pour une 
-      <a href="./tb_roles/voyante.html" style="color:blue;">Voyante</a> ou un 
-      <a href="./sv_roles/savant.html" style="color:blue;">Savant</a>).</li>
+  <li>Si le <span style="color:#a82020; font-weight:bold;">Mal</span> écrase : glissez parfois une vraie info à un <a href="./tb_roles/ivrogne.html" style="color:#0a3871; font-weight:bold;">Ivrogne</a>, 
+      ou rendez visible qu’une <a href="./tb_roles/espion.html" style="color:#a82020; font-weight:bold;">Espionne</a> exécutée était bien ce rôle.</li>
+  <li>Si le <span style="color:#0a3871; font-weight:bold;">Bien</span> domine : brouillez un peu (fausses pistes pour une 
+      <a href="./tb_roles/voyante.html" style="color:#0a3871; font-weight:bold;">Voyante</a> ou un 
+      <a href="./sv_roles/savant.html" style="color:#0a3871; font-weight:bold;">Savant</a>).</li>
 </ul>
 
-<h3> Aider les bluffeurs et bluffeuses</h3>
+<h3>Aider les bluffeurs et bluffeuses</h3>
 <p>
-  Quand les <span style="color:red;">Sbires</span> ou le <span style="color:red;">Démon</span> bluffent, 
+  Quand les <span style="color:#a82020; font-weight:bold;">Sbires</span> ou le <span style="color:#a82020; font-weight:bold;">Démon</span> bluffent, 
   <strong>renforcez</strong> leur mise en scène (gestes au Grimoire, validations discrètes cohérentes).
 </p>
 
@@ -288,9 +290,9 @@ image: /images/logogold.png
 
 <h3>Réunir les Maléfiques</h3>
 <p>
-  Réveiller ensemble le <span style="color:red;">Démon</span> et les <span style="color:red;">Sbires</span> crée une connivence utile. 
+  Réveiller ensemble le <span style="color:#a82020; font-weight:bold;">Démon</span> et les <span style="color:#a82020; font-weight:bold;">Sbires</span> crée une connivence utile. 
   Attention toutefois aux scripts exigeant l’inverse (ex. 
-  <a href="./bmr_roles/lunatique.html" style="color:blue;">Lunatique</a>).
+  <a href="./bmr_roles/lunatique.html" style="color:#0a3871; font-weight:bold;">Lunatique</a>).
 </p>
 
 <h3>Le Conteur, équilibriste et narrateur</h3>
@@ -310,21 +312,21 @@ image: /images/logogold.png
 <p>
   Créer votre propre <strong>script</strong> est un grand plaisir du rôle de Conteur.
   Une fois à l’aise avec
-  <a href="./trouble_brewing.html" style="color:#b58b52;">Trouble Brewing</a>, 
-  <a href="./bmr.html" style="color:#ffa64d;">Bad Moon Rising</a> et 
-  <a href="./sv.html" style="color:#d67bff;">Sects & Violets</a>, 
+  <a href="./trouble_brewing.html" style="color:#8c6228; font-weight:bold;">Trouble Brewing</a>, 
+  <a href="./bmr.html" style="color:#b85d19; font-weight:bold;">Bad Moon Rising</a> et 
+  <a href="./sv.html" style="color:#6a1b9a; font-weight:bold;">Sects & Violets</a>, 
   imaginez vos propres combinaisons.
 </p>
 
 <h3>Composer votre script</h3>
 <p>
   Choisissez des rôles qui se complètent bien (par exemple une 
-  <a href="./sv_roles/pithag.html" style="color:red;">Guenaude</a>, un 
-  <a href="./tb_roles/saint.html" style="color:blue;">Saint</a>, une 
-  <a href="./sv_roles/jumeaumalefique.html" style="color:red;">Jumelle Maléfique</a>, un 
-  <a href="./bmr_roles/aubergiste.html" style="color:blue;">Aubergiste</a>…), 
+  <a href="./sv_roles/pithag.html" style="color:#a82020; font-weight:bold;">Guenaude</a>, un 
+  <a href="./tb_roles/saint.html" style="color:#0a3871; font-weight:bold;">Saint</a>, une 
+  <a href="./sv_roles/jumeaumalefique.html" style="color:#a82020; font-weight:bold;">Jumelle Maléfique</a>, un 
+  <a href="./bmr_roles/aubergiste.html" style="color:#0a3871; font-weight:bold;">Aubergiste</a>…), 
   puis utilisez 
-  <a href="https://script.bloodontheclocktower.com">l'Outil de Script</a> 
+  <a href="https://script.bloodontheclocktower.com" target="_blank" rel="noopener noreferrer" style="color:#5C2E1F; font-weight:bold;">l'Outil de Script</a> 
   pour générer la liste des rôles personnalisée et l'ordre de nuit.
 </p>
 
@@ -336,13 +338,13 @@ image: /images/logogold.png
 
 <h3>Intégrer les Voyageurs et Voyageuses</h3>
 <p>
-  Les <a href="./voyageurs/voyageurs.html" style="color:purple;">Voyageurs et Voyageuses</a> enrichissent les parties personnalisées. 
+  Les <a href="./voyageurs/voyageurs.html" style="color:#6a1b9a; font-weight:bold;">Voyageurs et Voyageuses</a> enrichissent les parties personnalisées. 
   Préparez une sélection adaptée à l’ambiance.
 </p>
 
 <h3>Utiliser les Légendaires pour équilibrer</h3>
 <p>
-  Les <a href="./legendaire.html" style="color:#b58b52;">Légendaires</a> aident à ajuster la difficulté (nombre de Marginaux, désinformation, etc.).
+  Les <a href="./legendaire.html" style="color:#8c6228; font-weight:bold;">Légendaires</a> aident à ajuster la difficulté (nombre de Marginaux, désinformation, etc.).
 </p>
 
 <h3>Gérer les interactions complexes</h3>
@@ -354,7 +356,7 @@ image: /images/logogold.png
 <h3>Découvrir Teensyville</h3>
 <p>
   Format 5–6 joueurs, idéal pour les soirées rapides et l’initiation. 
-  Le script builder le gère très bien.
+  L'Outil de Script le gère très bien.
 </p>
 
 <h3>Conseils finaux</h3>
@@ -430,7 +432,7 @@ image: /images/logogold.png
 <h3>Utiliser les Légendaires</h3>
 <p>
   Adaptez vos parties aux profils (besoin de calme, de confiance, etc.). 
-  Connaître vos <a href="./legendaire.html" style="color:#b58b52;">Légendaires</a> rend les parties plus inclusives.
+  Connaître vos <a href="./legendaire.html" style="color:#8c6228; font-weight:bold;">Légendaires</a> rend les parties plus inclusives.
 </p>
 
 <h3>Cultiver la convivialité</h3>
@@ -446,10 +448,10 @@ image: /images/logogold.png
   Que vos parties soient pleines de mystères, de rires et de clochers résonnants.
 </p>
 
-<h2>Fin de nos conseils </h2>
+<h2>Fin de nos conseils</h2>
 
-<ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
-  <li><a href="#top" style="color:#d4a76a; font-weight:bold; text-decoration:none;">Revenir en haut de la page</a></li>
-  <li><a href="./glossaire.html" style="color:#e0c99d; font-weight:bold; text-decoration:none;">Glossaire des termes</a></li>
-  <li><a href="./index.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à la page d’accueil</a></li>
+<ul style="font-size:20px; line-height:1.8;">
+  <li><a href="#top" style="color:#5C2E1F; font-weight:bold; text-decoration:none;">↑ Revenir en haut de la page</a></li>
+  <li><a href="./glossaire.html" style="color:#5C2E1F; font-weight:bold; text-decoration:none;">Glossaire des termes</a></li>
+  <li><a href="./index.html" style="color:#5C2E1F; font-weight:bold; text-decoration:none;">← Retour à la page d’accueil</a></li>
 </ul>
