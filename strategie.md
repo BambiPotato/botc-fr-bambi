@@ -187,8 +187,8 @@ Si vous êtes un rôle qui aime être ciblé la nuit, bluffez un rôle à risque
 <h2 id="section12">Bon sang, je suis <span style="color:blue;">Marginal</span> !</h2>
 
 <p>
-Transformez votre handicap en avantage.  
-Chaque Étranger apporte de la profondeur stratégique :
+Transformez votre malus en avantage.  
+Chaque Marginal apporte de la profondeur stratégique :
 </p>
 
 <ul>
@@ -204,7 +204,7 @@ pas assez ➜ un <a href="./bmr_roles/parrain.html" style="color:red;">Parrain</
 </p>
 
 <p>
-En fin de partie, si vous êtes toujours vivant, révélez votre statut : cela réduit les risques d’exécution.
+En fin de partie, si vous êtes toujours en vie, révélez votre rôle : cela réduit les risques d’exécution.
 </p>
 
 <hr>
@@ -219,7 +219,7 @@ Respirez. Les maléfiques gagnent par coordination, mensonge et influence.
 <h3 style="color:#5C2E1F;">  Connaissez votre rôle</h3>
 <ul>
   <li><a href="./tb_roles/empoisonneur.html" style="color:red;">Empoisonneur</a> : sabotez les grands informateurs.</li>
-  <li><a href="./tb_roles/femmeecarlate.html" style="color:red;">Femme Écarlate</a> : inspirez confiance, prête à prendre la relève.</li>
+  <li><a href="./tb_roles/femmeecarlate.html" style="color:red;">Femme écarlate</a> : inspirez confiance, prête à prendre la relève.</li>
 </ul>
 
 <h3 style="color:#e0c99d;">  Comprenez avant d’agir</h3>
