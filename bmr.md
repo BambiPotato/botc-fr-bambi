@@ -323,7 +323,7 @@ le <a href="./bmr_roles/menestrel.html" style="color:#4ea3ff; font-weight:bold; 
 <!-- ÉTRANGERS -->
 
 <p style="text-align:left; color:#e0c99d; font-size:20px;">
-  <a id="etrangers" href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>
+  <a id="etrangers" href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>
 </p>
 
 <hr>
