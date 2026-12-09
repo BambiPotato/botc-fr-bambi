@@ -228,7 +228,7 @@ Les Sbires ne peuvent pas gagner sans leur Démon, mais leurs capacités perturb
 
 
 - [**Villageois**](villageois.md)  
-- [**Marginaux**](etrangers.md)  
+- [**Marginaux**](marginaux.md)  
 - [<span style="color:red">**Démons**</span>](demons.md)  
 
 
