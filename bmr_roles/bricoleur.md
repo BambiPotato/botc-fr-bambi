@@ -29,7 +29,7 @@ image: /images/Icon_tinker.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
   </li>
   <li>
     <strong>Artiste :</strong> Aidan Roberts
@@ -156,7 +156,7 @@ Nous vous recommandons de ne jamais tuer le Bricoleur si cela met un terme à la
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Si vous mourez pendant la nuit, attribuez votre mort à votre « capacité » afin d’embrouiller le groupe.<br> Si les joueurs pensent que votre mort est due au <strong>Bricoleur</strong>, ils resteront dans l’incertitude quant au <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> en jeu, mais aussi quant aux autres rôles pouvant provoquer des morts, comme le <a href="./parieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Parieur</a>, la <a href="./commere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Commère</a> ou la <a href="../tb_roles/grandmere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Grand-Mère</a>.
+• Si vous mourez pendant la nuit, attribuez votre mort à votre « capacité » afin d’embrouiller le groupe.<br> Si les joueurs pensent que votre mort est due au <strong>Bricoleur</strong>, ils resteront dans l’incertitude quant au <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> en jeu, mais aussi quant aux autres rôles pouvant provoquer des morts, comme le <a href="./parieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Parieur</a>, la <a href="./commere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Commère</a> ou la <a href="../tb_roles/grandmere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Grand-mère</a>.
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -175,6 +175,6 @@ Nous vous recommandons de ne jamais tuer le Bricoleur si cela met un terme à la
 
 <p style="text-align:left; font-size:18px; margin-top:20px;">
    <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
-   <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
+   <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
    <a href="../bmr.html" style="color:#ffa64d; font-weight:bold; text-decoration:none;">Retour à Bad Moon Rising</a>
 </p>
