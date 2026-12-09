@@ -31,7 +31,7 @@ image: /images/Icon_goon.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
     Marginal
     </a>
   </li>
@@ -225,6 +225,6 @@ Le Gros bras peut être un bluff délicat. Il est conseillé de garder le silenc
 
 <p style="text-align:left; font-size:18px; margin-top:00px;">
 • <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a><br>
-• <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
+• <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Retour aux Marginaux</a><br>
 • <a href="../bmr.html" style="color:#ffa64d; font-weight:bold; text-decoration:none;">Retour à Bad Moon Rising</a>
 </p>
