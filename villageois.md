@@ -427,7 +427,7 @@ Leur rôle est de collecter des informations, de protéger leurs alliés et de m
 <hr class="explication">
 
 
-- [**Marginaux**](etrangers.md)  
+- [**Marginaux**](marginaux.md)  
 - [<span style="color:red">**Sbires**</span>](sbires.md)  
 - [<span style="color:red">**Démons**</span>](demons.md)  
 
