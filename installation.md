@@ -96,7 +96,7 @@ le
 le 
 <a href="./sv_roles/fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> 
 ou la 
-<a href="./sv_roles/jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a> 
+<a href="./sv_roles/jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a> 
 peuvent donner un avantage injuste à une équipe.)
 </p>
 <div class="botc-note">
@@ -113,7 +113,7 @@ De même, nous vous conseillons de mener une ou deux parties avec cinq à dix jo
   <li>Placez une pile de jetons de vote au centre de la Place du Village.</li>
   <li>Glissez partiellement la fiche des <a href="./voyageurs/voyageurs.html" style="color:#9b59b6; font-weight:bold; text-decoration:none;">Voyageurs</a> 
     sous la Place du Village, de façon à ce que le nombre de <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>, 
-    de <a href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> et 
+    de <a href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> et 
     de <a href="./sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> soit visible.</li>
 </ul>
 
@@ -136,7 +136,7 @@ Une seconde fiche des règles se trouve au verso de la fiche des Voyageurs, rang
 <h2 id="roles" style="color:#5C2E1F; font-weight:bold;">6. Choisissez secrètement les rôles</h2>
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
 Prenez tous les jetons <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> dans la boîte du module choisi et sélectionnez-en le nombre approprié en fonction du nombre de joueurs, comme indiqué sur la fiche de mise en place. <br>
-Placez ces jetons de rôle sur le côté gauche du Grimoire, puis remettez tous les jetons <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> restants dans la boîte du module. Faites ensuite de même pour les jetons <a href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, <a href="./sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> et le <a href="./demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>. <br> Faites tout cela en secret : les joueurs ne savent pas quels rôles sont en jeu.
+Placez ces jetons de rôle sur le côté gauche du Grimoire, puis remettez tous les jetons <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> restants dans la boîte du module. Faites ensuite de même pour les jetons <a href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, <a href="./sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> et le <a href="./demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>. <br> Faites tout cela en secret : les joueurs ne savent pas quels rôles sont en jeu.
 </p>
 
 <div class="botc-note">
@@ -215,7 +215,7 @@ Cette configuration donnera une partie beaucoup plus calme, les joueurs découvr
 </p>
 
 <p style="margin-bottom:0;">
-Il s'agit d'une configuration plus avancée, qui demande une logique plus approfondie de la part des joueurs, mais qui peut être très gratifiante s'ils parviennent à la résoudre. N'oubliez pas que la <a href="./tb_roles/reclus.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Recluse</a> peut apparaître comme le <a href="./tb_roles/imp.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Diablotin</a> auprès de la <a href="./tb_roles/voyante.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Voyante</a>, du <a href="./tb_roles/croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> et de la <a href="./tb_roles/mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse</a> ! <br> Et n'oubliez pas que l'<a href="./tb_roles/espion.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Espionne</a> peut apparaître comme une <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageoise</a> à l'<a href="./tb_roles/vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a>, au <a href="./tb_roles/croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> et à la <a href="./tb_roles/lavandiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lavandière</a>.
+Il s'agit d'une configuration plus avancée, qui demande une logique plus approfondie de la part des joueurs, mais qui peut être très gratifiante s'ils parviennent à la résoudre. N'oubliez pas que la <a href="./tb_roles/reclus.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Recluse</a> peut apparaître comme le <a href="./tb_roles/imp.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Diablotin</a> auprès de la <a href="./tb_roles/voyante.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Voyante</a>, du <a href="./tb_roles/croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> et de la <a href="./tb_roles/mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse</a> ! <br> Et n'oubliez pas que l'<a href="./tb_roles/espion.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Espionne</a> peut apparaître comme un <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> pour l' <a href="./tb_roles/vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a>, le <a href="./tb_roles/croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> et la <a href="./tb_roles/lavandiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lavandière</a>.
 </p>
 
 </div>
@@ -238,7 +238,7 @@ Exemple
 </h3>
 
 <p style="margin:0; color:#f5f5f5; font-size:18px; line-height:1.7;">
-Le jeton du <a href="./tb_roles/baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> comporte le texte <strong>[+2 <a href="./etrangers.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Marginaux</a>]</strong>. <br> Le <a href="./tb_roles/baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> ajoute deux jetons <a href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> à la partie, mais retire deux <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>. <br> D’autres rôles, comme l’ <a href="./tb_roles/ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a>, fonctionnent de manière similaire.
+Le jeton du <a href="./tb_roles/baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> comporte le texte <strong>[+2 <a href="./marginaux.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Marginaux</a>]</strong>. <br> Le <a href="./tb_roles/baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> ajoute deux jetons <a href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> à la partie, mais retire deux <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>. <br> D’autres rôles, comme l’ <a href="./tb_roles/ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a>, fonctionnent de manière similaire.
 </p>
 
 </div>
