@@ -53,7 +53,7 @@ La fin d’une nuit, juste avant le début du jour suivant. Les rôles qui agiss
 <h2 id="b">🅱️ B</h2>
 
 **Bon / Bien**  
-Alignement bon. Les <a href="./villageois.html" style="color:blue; font-weight:bold; text-decoration:none;">Villageois</a> et les <a href="./etrangers.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginaux</a> (rôles bleus 🔵) commencent bons. Le Bien gagne si le Démon meurt.
+Alignement bon. Les <a href="./villageois.html" style="color:blue; font-weight:bold; text-decoration:none;">Villageois</a> et les <a href="./marginaux.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginaux</a> (rôles bleus 🔵) commencent bons. Le Bien gagne si le Démon meurt.
 
 **BOTC**  
 Blood on the Clocktower, le meilleur jeu de bluff au monde, en toute objectivité !
