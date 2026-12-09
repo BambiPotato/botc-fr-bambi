@@ -92,7 +92,7 @@ Les joueurs sont répartis en deux équipes :
 Ils enquêtent pour sauver le village en traquant le Démon et en le faisant exécuter.
 <br>
 <a href="./villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> : rôles de protection et d’informations qui aident à la résolution de la partie.<br>
-<a href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> : rôles avec un malus ou une particularité qui complique la partie des Villageois.
+<a href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> : rôles avec un malus ou une particularité qui complique la partie des Villageois.
 
 <br><br>
 
