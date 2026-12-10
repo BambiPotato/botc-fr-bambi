@@ -386,7 +386,7 @@ h2[id="9-lorics"] { color: #4caf50 !important; }
 
 
 
-<!--  ÉTRANGERS -->
+<!--  Marginaux -->
 <h2 id="4-marginaux" style="color:#4ea3ff !important; font-weight:800; font-size:24px; text-align:left; margin-top:30px;">Marginaux</h2>
 <hr>
 
