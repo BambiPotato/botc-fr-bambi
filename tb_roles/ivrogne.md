@@ -127,21 +127,19 @@ Instructions au Conteur
 <ul style="color:#f5f5f5; font-size:20px; line-height:1.7; margin-left:00px;">
   <li>
     L’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, qui pense être le
-    <a href="./soldat.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Soldat</a>,<br>
-    est attaqué par le
+    <a href="./soldat.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Soldat</a>, est attaqué par le
     <a href="./imp.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Diablotin</a>.<br>
     L’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> meurt.
   </li>
   <li>
     L’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, qui pense être l’
-    <a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a>,<br>
-    se réveille et apprend « 0 », alors qu’il est assis à côté d’un joueur <span style="color:#d45b5b; font-weight:bold;">maléfique</span>.<br>
+    <a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a>, 
+    se réveille et apprend « 0 », alors qu’il est assis à côté d’un joueur maléfique.<br>
     La nuit suivante, il apprend « 1 ».
   </li>
   <li>
     L’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, qui pense être la
-    <a href="./gardien.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Corneille</a>, 
-    est tué la nuit.<br> Il choisit le
+    <a href="./gardien.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Corneille</a>, est tué la nuit.<br> Il choisit le
     <a href="./saint.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Saint</a>,
     mais apprend que ce joueur est l’
     <a href="./empoisonneur.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Empoisonneur</a>.
@@ -187,36 +185,29 @@ Instructions au Conteur
   <li>
     Des rôles comme le
     <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a>
-    et la <a href="./gardien.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Corneille</a><br>
+    et la <a href="./gardien.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Corneille</a> 
     verront le rôle <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> lorsqu’ils vérifient ce joueur.<br>
-    Vous ne “comptez” pas comme un <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> :<br>
+    Vous ne “comptez” pas comme un <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> : 
     vous pensez juste l’être.<br>
     C’est aussi vrai pour l'
-    <a href="./vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a> :<br>
+    <a href="./vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a> :
     un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> ne peut pas activer sa capacité, car il n’est pas réellement <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>, mais <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.
   </li>
   <li>
-    Si vous avez compris que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, essayez de “reconstruire” ce que vous savez :<br>
-    par exemple, si vous pensiez être l’<a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a> et avez eu « 0 »,<br>
-    soupçonnez qu’au moins un voisin est peut-être <span style="color:#d45b5b; font-weight:bold;">maléfique</span>.<br>
-    Ou si vous pensiez être le <a href="./enqueteur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Détective</a>,<br>
-    vous pouvez souvent supposer qu’aucun des deux joueurs vus n’est <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a>.
+    Si vous avez compris que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, essayez de “reconstruire” ce que vous savez :
+    par exemple, si vous pensiez être l’<a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a> et avez eu « 0 », soupçonnez qu’au moins un voisin est peut-être maléfique.<br>
+    Ou si vous pensiez être le <a href="./enqueteur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Détective</a>, vous pouvez souvent supposer qu’aucun des deux joueurs vus n’est <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a>.
   </li>
   <li>
     L’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> reçoit des informations peu fiables, pas “forcément fausses”.<br>
-    Dans la majorité des cas, elles seront erronées,<br>
-    mais parfois le Conteur peut vous dire la vérité si l’alternative révélerait forcément que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>.
+    Dans la majorité des cas, elles seront erronées, mais parfois le Conteur peut vous dire la vérité si l’alternative révélerait forcément que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>.
   </li>
   <li>
     Gardez à l’esprit que des rôles comme la
-    <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a>,<br>
-    le
-    <a href="./moine.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Moine</a><br>
-    et le
-    <a href="./maire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maire</a><br>
-    ne peuvent pas influencer la partie avec leur capacité s’ils sont en réalité l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>.<br>
-    Par exemple, une <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a> ne tuera pas un bon joueur “à la place du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>” :<br>
-    son tir échouera toujours.
+    <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a>, le
+    <a href="./moine.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Moine</a> et le
+    <a href="./maire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maire</a> ne peuvent pas influencer la partie avec leur capacité s’ils sont en réalité l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>.<br>
+    Par exemple, une <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a> ne tuera pas un bon joueur “à la place du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>” : son tir échouera toujours.
   </li>
 </ul>
 
@@ -232,8 +223,7 @@ Instructions au Conteur
 
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
   <li>
-    Au début, vous ne sauriez pas que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> :<br>
-    vous recevriez un rôle de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>.<br>
+    Au début, vous ne sauriez pas que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> : vous recevriez un rôle de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>.<br>
     Le Conteur vous traiterait comme si vous étiez ce <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>.
   </li>
   <li>
@@ -241,54 +231,47 @@ Instructions au Conteur
   </li>
   <li>
     Bluffez un rôle qui gagne des informations de façon “passive”, comme la
-    <a href="./voyante.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Voyante</a>,<br>
-    le
-    <a href="./enqueteur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Détective</a>,<br>
+    <a href="./voyante.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Voyante</a>, le
+    <a href="./enqueteur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Détective</a>,
     l’
-    <a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a>,<br>
+    <a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a>,
     la
-    <a href="./lavandiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lavandière</a>,<br>
+    <a href="./lavandiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Lavandière</a>,
     le
-    <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a><br>
+    <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> 
     ou l'
-    <a href="./bibliothecaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Archiviste</a>,<br>
+    <a href="./bibliothecaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Archiviste</a>,
     puis donnez des informations volontairement et clairement fausses : vous aurez l’air “évidemment Ivrogne”.
   </li>
   <li>
     Bluffez un rôle dont la capacité peut “échouer”, puis réagissez avec surprise et proposez que vous soyez l’<a href="./ivrogne.html" style="color:#f5f5f5 font-weight:bold; text-decoration:none;">Ivrogne</a>.<br>
-    Par exemple : bluffez le <a href="./moine.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Moine</a> et dites que la personne protégée est morte quand même ;<br>
-    bluffez le <a href="./soldat.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Soldat</a> et faites-vous tuer ;<br>
-    bluffez la <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a> ou nommez la <a href="./vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a> et faites semblant d’être choqué que rien ne se passe.
+    Par exemple : bluffez le <a href="./moine.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Moine</a> et dites que la personne protégée est morte quand même ;
+    bluffez le <a href="./soldat.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Soldat</a> et faites-vous tuer ;
+    bluffez la <a href="./mercenaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Pourfendeuse </a> ou nommez l' <a href="./vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a> et faites semblant d’être choqué que rien ne se passe.
   </li>
   <li>
-    Insinuez qu’il y a un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> en jeu et lancez une “chasse à l’Ivrogne” :<br>
-    cela détourne l’attention de l’objectif principal (trouver le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>)<br>
+    Insinuez qu’il y a un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> en jeu et lancez une “chasse à l’Ivrogne” :
+    cela détourne l’attention de l’objectif principal (trouver le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>)
     et fait douter l’équipe du Bien de ses propres informations.
   </li>
   <li>
-    Insinuez qu’un joueur particulier est <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>,<br>
-    surtout s’il a des informations accablantes contre votre équipe (par exemple, un
+    Insinuez qu’un joueur particulier est <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, surtout s’il a des informations accablantes contre votre équipe (par exemple, un
     <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a>
     qui affirme qu’un <a href="./empoisonneur.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Empoisonneur</a> mort était bien <a href="./empoisonneur.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Empoisonneur</a>).
   </li>
   <li>
-    Convaincre le groupe qu’un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> est en jeu est beaucoup plus facile si le nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> revendiqués publiquement colle avec votre histoire.<br>
-    Si un joueur <span style="color:#d45b5b; font-weight:bold;">maléfique</span> bluffe aussi un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, cela rend “crédible” l’idée qu’un <a href="./baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> est en jeu.
+    Convaincre le groupe qu’un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> est en jeu est beaucoup plus facile si le nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> revendiqués publiquement colle avec votre histoire.<br>
+    Si un joueur maléfique bluffe aussi un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, cela rend “crédible” l’idée qu’un <a href="./baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> est en jeu.
   </li>
   <li>
-    Si vous voulez qu’un allié <span style="color:#d45b5b; font-weight:bold;">maléfique</span> soutienne votre bluff d’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>,<br>
-    demandez-lui de bluffer l' <a href="./bibliothecaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Archiviste</a>.<br>
+    Si vous voulez qu’un allié <span style="color:#d45b5b; font-weight:bold;">maléfique</span> soutienne votre bluff d’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, demandez-lui de bluffer l' <a href="./bibliothecaire.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Archiviste</a>.<br>
     La <a href="./gardien.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Corneille</a> et 
-    le <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> fonctionnent bien aussi,<br>
-    mais l’un de vous devra mourir pour que ça marche.
+    le <a href="./croquemort.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Fossoyeur</a> fonctionnent bien aussi, mais l’un de vous devra mourir pour que ça marche.
   </li>
   <li>
-    Si vous comptez bluffer l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> plus tard et que vous pensez pouvoir réussir,<br>
-    donnez au début des informations “opposées” à ce que vous voulez que le Bien croie.<br>
-    Par exemple : si vous prétendez être l’<a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a> et que vous voulez faire exécuter vos voisins au final,<br>
-    dites d’abord qu’ils sont tous les deux bons.<br>
-    Si ensuite le groupe conclut que vous étiez l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>,<br>
-    il pensera qu’au moins l’un de vos voisins est <span style="color:#d45b5b; font-weight:bold;">maléfique</span> et les exécutera.
+    Si vous comptez bluffer l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> plus tard et que vous pensez pouvoir réussir, donnez au début des informations “opposées” à ce que vous voulez que le Bien croie.<br>
+    Par exemple : si vous prétendez être l’<a href="./empathique.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Empathe</a> et que vous voulez faire exécuter vos voisins au final, dites d’abord qu’ils sont tous les deux bons.<br>
+    Si ensuite le groupe conclut que vous étiez l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, il pensera qu’au moins l’un de vos voisins est <span style="color:#d45b5b; font-weight:bold;">maléfique</span> et les exécutera.
   </li>
 </ul>
 
