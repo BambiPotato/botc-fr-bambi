@@ -131,18 +131,16 @@ Dans les parties à peu de joueurs, nous vous conseillons de placer le jeton <st
 - Si vous avez une paire de joueurs pour laquelle vous avez obtenu un « oui », et une autre paire pour laquelle vous avez obtenu un « non », essayez de choisir un joueur dans chaque paire.
   -	Si vous obtenez à nouveau un « oui », alors le joueur sur lequel vous avez eu un « oui » les deux fois est celui que votre capacité détecte.
   - Sinon, c’est le joueur de la paire initiale avec « oui » que vous n’avez pas choisi cette fois-ci qu’il faut surveiller.
-  - Si vous avez obtenu un « oui » sur des joueurs que vous soupçonnez,<br> confirmer lequel d’entre eux déclenche réellement votre capacité peut vous donner un objectif clair, surtout si ce joueur est encore en vie à la fin de la partie.
+  - Si vous avez obtenu un « oui » sur des joueurs que vous soupçonnez, confirmer lequel d’entre eux déclenche réellement votre capacité peut vous donner un objectif clair, surtout si ce joueur est encore en vie à la fin de la partie.
   
 - Vous ne disposez que d’un nombre limité de nuits pour recueillir des informations.<br> En passer trop à vous concentrer sur une ou deux personnes peut vous laisser avec peu d’éléments exploitables en fin de partie.<br> C’est pourquoi il est généralement plus efficace de commencer la partie en ratissant large, afin d’obtenir des informations sur autant de paires que possible.<br> Ensuite, une fois que vous avez une vision d’ensemble, concentrez-vous sur les joueurs qui vous paraissent les plus suspects.
   
-- N’oubliez pas que le [<span style="color:red">Diablotin</span>](imp.md) peut se tuer lui-même et faire qu’un Sbire devienne le Démon,  et que s’il est exécuté, la [<span style="color:red">Femme Écarlate</span>](femmeecarlate.md) peut devenir le Démon. 
+- N’oubliez pas que le [<span style="color:red">Diablotin</span>](imp.md) peut se tuer lui-même et faire qu’un Sbire devienne le Démon,  et que s’il est exécuté, la [<span style="color:red">Femme écarlate</span>](femmeecarlate.md) peut devenir le Démon. 
   
 - Ainsi, même si vous avez obtenu un « non » sur quelqu’un plus tôt dans la partie, cela ne signifie pas qu’il ne soit pas le Démon à présent.<br> Si vous pensez que le Démon est mort, essayez de choisir un joueur que vous soupçonnez d’être un Sbire et <br> sur lequel vous aviez auparavant obtenu un « non », afin de voir si votre information a changé.
 
-- Votre faux positif le **LEURRE** est choisi au début de la partie et ne se déplace pas,<br>
-et votre capacité ne vous fera jamais recevoir de faux résultat concernant plus d’un joueur.<br>
-- Rappelez-vous que ce faux enregistrement peut concerner n’importe qui, y compris vous-même,<br>
-et qu’un « oui » ne constitue pas une confirmation certaine de la présence d’un Démon.<br>
+- Votre faux positif le **LEURRE** est choisi au début de la partie et ne se déplace pas, et votre capacité ne vous fera jamais recevoir de faux résultat concernant plus d’un joueur.<br>
+- Rappelez-vous que ce faux enregistrement peut concerner n’importe qui, y compris vous-même, et qu’un « oui » ne constitue pas une confirmation certaine de la présence d’un Démon.<br>
 
 - Vous pouvez vous choisir vous-même comme l’un des deux joueurs. 
   - Puisque vous savez que vous n’êtes pas le Démon, cela vous permet d’obtenir une information ciblée sur un joueur précis. 
