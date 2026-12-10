@@ -29,7 +29,7 @@ image: "/images/Icon_mutant.png"
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
      Marginal
     </a>
   </li>
@@ -83,13 +83,13 @@ image: "/images/Icon_mutant.png"
   <li style="margin-bottom:14px;">
     On dit qu’un joueur est <strong>« fou »</strong> quand il tente de convaincre le groupe de quelque chose.<br>
     Donc, si le joueur ayant comme rôle la Bête de foire se montre fou d’être une Bête de foire, cela signifie qu’il tente de convaincre le groupe qu’il l’est.<br>
-    S’il se montre fou d’être un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, cela signifie qu’il tente de convaincre des joueurs qu’il est un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.
+    S’il se montre fou d’être un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, cela signifie qu’il tente de convaincre des joueurs qu’il est un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.
   </li>
 
   <li style="margin-bottom:14px;">
     Une telle folie peut se montrer verbalement ou en silence (par exemple en évitant de répondre à certaines questions).<br>
     C’est toujours au Conteur de surveiller les intentions de la Bête de foire.<br>
-    Si vous pensez qu’elle tente de convaincre le groupe qu’elle est une <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginale</a>, quelle que soit la manière utilisée, vous pouvez l’exécuter (même en dehors de l’étape de nomination).<br>
+    Si vous pensez qu’elle tente de convaincre le groupe qu’elle est une <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginale</a>, quelle que soit la manière utilisée, vous pouvez l’exécuter (même en dehors de l’étape de nomination).<br>
     Si vous le faites, aucune autre exécution ne peut survenir dans la journée, car il ne peut y avoir qu’une seule exécution par jour.
   </li>
 
@@ -110,7 +110,7 @@ Instructions au Conteur
 
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
   <li style="margin-bottom:14px;">
-    À tout moment (même la nuit), si vous pensez que le joueur ayant comme rôle la Bête de foire se montre fou d’être un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, alors vous pouvez décider d’exécuter la Bête de foire.<br>
+    À tout moment (même la nuit), si vous pensez que le joueur ayant comme rôle la Bête de foire se montre fou d’être un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, alors vous pouvez décider d’exécuter la Bête de foire.<br>
     Annoncez-le au groupe.<br>
     Ce joueur meurt : marquez-le d’un linceul.
   </li>
@@ -158,11 +158,11 @@ Instructions au Conteur
 
   <li style="margin-bottom:14px;">
     N’admettez jamais être la Bête de foire.<br>
-    N’admettez même jamais être un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.<br>
+    N’admettez même jamais être un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.<br>
     Bien sûr, <strong>« admettre »</strong> est une notion difficile à définir.<br>
     Dans <strong>Blood on the Clocktower</strong>, on utilise plutôt le terme <strong>« fou »</strong>.<br>
     Cela signifie que si vous essayez de convaincre quelqu’un que vous êtes la Bête de foire, le Conteur peut, et devrait, vous exécuter immédiatement.<br>
-    De même, si vous essayez de convaincre le groupe que vous êtes un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, le Conteur peut, et devrait, vous exécuter immédiatement.<br>
+    De même, si vous essayez de convaincre le groupe que vous êtes un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, le Conteur peut, et devrait, vous exécuter immédiatement.<br>
     Cela relève du jugement du Conteur, qui prendra sa décision en fonction de ce qu’il pense que vous essayez de faire, et pas seulement des mots que vous employez.<br>
     Par exemple, si vous dites au groupe que <strong>« vous êtes peut-être la Bête de foire, mais peut-être pas »</strong>, le Conteur peut juger que vous essayez de convaincre le groupe que vous êtes la Bête de foire, et vous exécuter.<br>
     Ou, si tout le groupe vous demande quel est votre rôle et que vous restez silencieux, refusant de dire qui vous êtes, le Conteur peut juger que votre silence est une manière d’essayer de convaincre le groupe que vous êtes la Bête de foire, et vous exécuter.
@@ -234,10 +234,10 @@ Lorsque vous bluffez la <strong>Bête de foire,</strong> il y a quelques éléme
   </li>
 
 <li style="margin-bottom:14px;">
-  L’un des grands avantages du bluff de Bête de foire est de pouvoir brouiller le nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.<br>
+  L’un des grands avantages du bluff de Bête de foire est de pouvoir brouiller le nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.<br>
   Chuchoter avec urgence à des joueurs bons que <strong>« cette <a href="./dulcinee.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Dulcinée</a> ment, parce que je suis le véritable Marginal ! »</strong> introduit la possibilité qu’un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> soit le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> en jeu.<br>
   Au minimum, cela jette le doute sur les <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> déjà révélés, puisque vous vous ajoutez à leur nombre.<br>
-  La nature secrète de la Bête de foire rend cette tactique particulièrement puissante, puisque vous pouvez, et devriez, convaincre les autres joueurs de débattre de votre existence à votre place, ce qui empêchera les pauvres véritables <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> de vous confronter directement et de faire remonter vos terribles mensonges jusqu’à votre équipe maléfique !
+  La nature secrète de la Bête de foire rend cette tactique particulièrement puissante, puisque vous pouvez, et devriez, convaincre les autres joueurs de débattre de votre existence à votre place, ce qui empêchera les pauvres véritables <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> de vous confronter directement et de faire remonter vos terribles mensonges jusqu’à votre équipe maléfique !
 </li>
 
 </ul>
@@ -248,5 +248,5 @@ Lorsque vous bluffez la <strong>Bête de foire,</strong> il y a quelques éléme
 <ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
   <li><a href="/botc-fr-bambi/" style="color:#d4a76a; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
   <li><a href="../sv.html" style="color:#9b59b6; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a></li>
-  <li><a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
+  <li><a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
 </ul>
