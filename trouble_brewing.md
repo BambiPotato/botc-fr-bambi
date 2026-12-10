@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Trouble Brewing
-description: Tous les rôles du module Trouble Brewing
+description: Tous les rôles du module Trouble Brewing.
 image: /images/Logo_trouble_brewing.png
 ---
 
@@ -100,7 +100,7 @@ image: /images/Logo_trouble_brewing.png
   <span style="font-weight:bold;">3.</span>
   <a href="#villageois" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Villageois</a><br>
   <span style="font-weight:bold;">4.</span>
-  <a href="#etrangers" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Marginaux</a><br>
+  <a href="#marginaux" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Marginaux</a><br>
   <span style="font-weight:bold;">5.</span>
   <a href="#sbires" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Sbires</a><br>
   <span style="font-weight:bold;">6.</span>
@@ -273,12 +273,12 @@ Les joueurs maléfiques voteront-ils pour exécuter un <a href="./sbires.html" s
 </div>
 
 <p style="text-align:left; color:#e0c99d; font-size:20px;">
-  <a id="etrangers" href="./etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>
+  <a id="etrangers" href="./marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>
 </p>
 
 <hr>
 
-<!-- GRID ÉTRANGERS -->
+<!-- GRID MARGINAUX -->
 <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:8px 0 6px 0;">
 
   <!-- Majordome -->
@@ -330,7 +330,7 @@ Les joueurs maléfiques voteront-ils pour exécuter un <a href="./sbires.html" s
   <!-- Femme Écarlate -->
   <a href="./tb_roles/femmeecarlate.html" style="text-decoration:none; flex:0 0 220px; text-align:center;">
     <img src="./images/Icon_scarletwoman.png" alt="Femme Écarlate" style="display:block; margin:0 auto; width:220px; height:auto; border-radius:12px;">
-    <span style="display:block; color:red; font-weight:bold; font-size:18px; margin-top:6px;">Femme Écarlate</span>
+    <span style="display:block; color:red; font-weight:bold; font-size:18px; margin-top:6px;">Femme écarlate</span>
   </a>
 
   <!-- Baron -->
