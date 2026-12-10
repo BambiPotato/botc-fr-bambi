@@ -36,7 +36,7 @@ image: /images/Icon_drunk-1.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
   </li>
   <li><strong>Artiste :</strong> Aidan Roberts</li>
   <li>
@@ -109,7 +109,7 @@ Instructions au Conteur
   <li>
     En préparant la première nuit, placez le rappel <strong>EST L’IVROGNE</strong> sur n’importe quel jeton de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>,<br>
     changeant secrètement le rôle de ce joueur en <a href="./ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a>.<br>
-    Il est maintenant un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> et n’a pas la capacité de ce <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> (mais il pense que si).
+    Il est maintenant un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> et n’a pas la capacité de ce <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> (mais il pense que si).
   </li>
   <li>
     Pendant la partie, agissez comme si l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> était réellement ce <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>.<br>
@@ -168,7 +168,7 @@ Instructions au Conteur
   <li>
     Savoir qu’un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> est en jeu est important :<br>
     cela permet aux <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> de savoir si leurs informations doivent être scrutées davantage.<br>
-    Le signe le plus évident est un nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> différent de celui attendu<br>
+    Le signe le plus évident est un nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> différent de celui attendu<br>
     (s’il y en a plus, il peut y avoir un <a href="./baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a> qui a laissé entrer un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> dans le Village).
   </li>
   <li>
@@ -193,7 +193,7 @@ Instructions au Conteur
     vous pensez juste l’être.<br>
     C’est aussi vrai pour l'
     <a href="./vierge.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Immaculée</a> :<br>
-    un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> ne peut pas activer sa capacité, car il n’est pas réellement <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>, mais <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.
+    un <a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a> ne peut pas activer sa capacité, car il n’est pas réellement <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>, mais <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>.
   </li>
   <li>
     Si vous avez compris que vous êtes l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, essayez de “reconstruire” ce que vous savez :<br>
@@ -227,7 +227,7 @@ Instructions au Conteur
 ---
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px; margin-right:20px;">
-  En bluffant l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, gardez quelques points en tête :
+  Lorsque vous bluffez l’<a href="./ivrogne.html" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Ivrogne</a>, gardez quelques points en tête :
 </p>
 
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
@@ -303,7 +303,7 @@ Instructions au Conteur
     🧞
     <img src="../images/Icon_boffin.png" alt="Boffin" width="24" style="vertical-align:middle; border-radius:6px; margin-right:4px;">
     <a href="../roles_experimentaux/boffin.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Laborantin</a>
-    : Le <span style="color:#d45b5b; font-weight:bold;">Démon</span> ne peut pas recevoir la capacité de l'Ivrogne grâce au Boffin.
+    : Le <span style="color:#d45b5b; font-weight:bold;">Démon</span> ne peut pas recevoir la capacité de l'Ivrogne grâce au <a href="../roles_experimentaux/boffin.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Laborantin</a>.
   </li>
   <li>
     🧞
