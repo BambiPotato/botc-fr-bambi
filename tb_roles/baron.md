@@ -173,7 +173,7 @@ l’ignorer trop longtemps peut le transformer en Démon en fin de partie.
     <img src="../images/Icon_plaguedoctor.png" alt="Docteur de la peste" width="24" style="vertical-align:middle; border-radius:6px; margin-right:4px;">
     <a href="../roles_experimentaux/plaguedoctor.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Docteur de peste</a> :  
     Si le Conteur gagne la capacité du Baron, jusqu’à deux joueurs deviennent des
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.
   </li>
 
 <li>
