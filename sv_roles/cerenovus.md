@@ -78,7 +78,7 @@ image: /images/Icon_cerenovus.png
 </p>
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
 <li style="margin-bottom:14px;">
-    Le Cerenovus choisit un rôle de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> ; le joueur ciblé doit alors être <strong>« fou »</strong> d’être ce rôle.<br>
+    Le Cerenovus choisit un rôle de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> ; le joueur ciblé doit alors être <strong>« fou »</strong> d’être ce rôle.<br>
     Il s’efforce donc de passer pour ce rôle lors de la journée du lendemain.<br>
     S’il ne le fait pas, il pourrait mourir.
   </li>
@@ -110,7 +110,7 @@ Instructions au Conteur
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
   <li style="margin-bottom:14px;">
     Chaque nuit, réveillez le Cerenovus.<br>
-    Il désigne n’importe quel joueur et n’importe quelle icône de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> sur sa fiche de rôles.<br>
+    Il désigne n’importe quel joueur et n’importe quelle icône de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> sur sa fiche de rôles.<br>
     Le Cerenovus se rendort.<br>
     Marquez le joueur choisi avec le jeton <strong>FOU</strong>.<br>
     Réveillez ce joueur, montrez-lui la tuile <strong>CE RÔLE VOUS A CHOISI</strong>, puis le jeton Cerenovus.<br>
@@ -186,7 +186,7 @@ Instructions au Conteur
     Lorsque vous choisissez votre cible, essayez d’être subtil ou cohérent.<br>
     Les joueurs qui ne sont plus sous l’effet de la Folie révéleront rapidement qu’ils ont été affectés, et l’équipe du Bien sera ensuite attentive aux comportements les plus évidents.<br>
     Pour éviter cela, vous pouvez choisir systématiquement le même joueur chaque nuit afin qu’il n’ait jamais l’occasion de révéler ce que vous lui faites subir, au prix d’une moindre flexibilité.<br>
-    Vous pouvez aussi choisir des rôles crédibles : par exemple, faire révéler un joueur comme un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> dans une partie où un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> est suspecté, ou pousser un joueur ayant donné des informations incohérentes à prétendre être le <a href="./charmeurdeserpent.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Charmeur de serpents</a>.
+    Vous pouvez aussi choisir des rôles crédibles : par exemple, faire révéler un joueur comme un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> dans une partie où un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> est suspecté, ou pousser un joueur ayant donné des informations incohérentes à prétendre être le <a href="./charmeurdeserpent.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Charmeur de serpents</a>.
   </li>
 
   <li style="margin-bottom:14px;">
@@ -194,7 +194,7 @@ Instructions au Conteur
     Par exemple, vous pouvez forcer un joueur à prétendre être le <a href="./sage.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Sage</a>… mais son bluff semblera plus crédible si, la veille, vous l’aviez obligé à prétendre être le <a href="./reveur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Rêveur</a>, comme pourrait le faire un véritable <a href="./sage.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Sage</a>.<br>
     Cela vous permet de discréditer le vrai <a href="./sage.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Sage</a> sans que cela ressemble simplement à un effet de Folie.<br>
     Vous pouvez également alimenter le récit que votre équipe maléfique cherche à construire.<br>
-    Par exemple, si vous essayez de convaincre le village qu’un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> est en jeu, rendez plusieurs joueurs fous d’être des <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.
+    Par exemple, si vous essayez de convaincre le village qu’un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> est en jeu, rendez plusieurs joueurs fous d’être des <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.
   </li>
 
   <li style="margin-bottom:14px;">
@@ -302,7 +302,7 @@ Instructions au Conteur
 <hr class="explication">
 
 
-<h2 style="color:#d45b5b; font-size:22px; margin-top:30px;">
+<h2 style="color:#d45b5b; font-size:22px; margin-top:00px;">
   🧞 Jinxes liés
 </h2>
 
