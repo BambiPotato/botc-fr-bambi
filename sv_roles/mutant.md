@@ -236,17 +236,15 @@ Lorsque vous bluffez la <strong>Bête de foire,</strong> il y a quelques éléme
 <li style="margin-bottom:14px;">
   L’un des grands avantages du bluff de Bête de foire est de pouvoir brouiller le nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>.<br>
   Chuchoter avec urgence à des joueurs bons que <strong>« cette <a href="./dulcinee.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Dulcinée</a> ment, parce que je suis le véritable Marginal ! »</strong> introduit la possibilité qu’un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a> soit le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> en jeu.<br>
-  Au minimum, cela jette le doute sur les <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> déjà révélés, puisque vous vous ajoutez à leur nombre.<br>
+  Au minimum, cela jette le doute sur les <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> déjà révélés, puisque vous vous ajoutez à leur nombre.<br>
   La nature secrète de la Bête de foire rend cette tactique particulièrement puissante, puisque vous pouvez, et devriez, convaincre les autres joueurs de débattre de votre existence à votre place, ce qui empêchera les pauvres véritables <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> de vous confronter directement et de faire remonter vos terribles mensonges jusqu’à votre équipe maléfique !
 </li>
 
 </ul>
-
 <hr class="explication">
 
-
-<ul style="color:#e0c99d; font-size:18px; line-height:0.0;">
+<ul style="color:#e0c99d; font-size:20px; line-height:1.8; list-style-type:none; margin-left:0; padding-left:0;">
   <li><a href="/botc-fr-bambi/" style="color:#d4a76a; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
-  <li><a href="../sv.html" style="color:#9b59b6; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a></li>
+  <li><a href="../sv.html" style="color:#9b59b6; font-weight:bold; text-decoration:none;">Sects & Violets</a></li>
   <li><a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
 </ul>
