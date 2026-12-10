@@ -153,7 +153,7 @@ Instructions au Conteur
   <li style="margin-bottom:14px;">
     Si vous avez un joueur dont vous êtes sûre qu’il est bon (vivant ou mort), vous pouvez utiliser cette personne comme point de référence pour l’alignement d’un autre joueur.<br>
     Si vous apprenez qu’ils sont d’alignements différents, alors vous pouvez être raisonnablement sûre que c’est le joueur inconnu qui est maléfique.<br>
-    C’est particulièrement puissant lorsqu’il faut gérer une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a> problématique.
+    C’est particulièrement puissant lorsqu’il faut gérer une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a> problématique.
   </li>
 
   <li style="margin-bottom:14px;">
