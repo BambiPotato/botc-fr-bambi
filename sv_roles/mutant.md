@@ -245,7 +245,7 @@ Lorsque vous bluffez la <strong>Bête de foire,</strong> il y a quelques éléme
 <hr class="explication">
 
 
-<ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
+<ul style="color:#e0c99d; font-size:18px; line-height:0.0;">
   <li><a href="/botc-fr-bambi/" style="color:#d4a76a; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
   <li><a href="../sv.html" style="color:#9b59b6; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a></li>
   <li><a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
