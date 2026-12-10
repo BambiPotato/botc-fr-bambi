@@ -152,7 +152,7 @@ Cela aide aussi à vous protéger, ainsi que les autres rôles qui recueillent d
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
 • Deviner que quelqu’un est un rôle maléfique est puissant si vous parvenez à le confirmer, mais difficile sans piste.<br>
 Si vous comptez suivre cette voie, essayez de trouver un <a href="./reveur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Rêveur</a> et d’obtenir ses informations (il aura forcément un rôle maléfique associé à quelqu’un au moment où vous utiliserez votre capacité !).<br>
-Cela peut aussi être très efficace face à une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a>.
+Cela peut aussi être très efficace face à une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a>.
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -179,7 +179,7 @@ Cela permet aussi à l’équipe du Bien de se coordonner tout en ne laissant au
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
 • Il n’y a aucune pénalité à deviner le mauvais rôle ; en réalité, une information fausse est tout aussi utile qu’une information vraie !<br>
-Si vous n’obtenez pas le nombre attendu, il se peut qu’un joueur maléfique tente de semer la confusion, qu’une <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginale</a> comme la <a href="./dulcinee.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Dulcinée</a> essaie de se cacher, ou même que vous ayez été affecté par le <a href="./cerenovus.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Cerenovus</a> !<br>
+Si vous n’obtenez pas le nombre attendu, il se peut qu’un joueur maléfique tente de semer la confusion, qu’un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> comme la <a href="./dulcinee.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Dulcinée</a> essaie de se cacher, ou même que vous ayez été affecté par le <a href="./cerenovus.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Cerenovus</a> !<br>
 Comprendre pourquoi votre nombre était incorrect vous donnera de précieuses informations sur le village.
 </p>
 
@@ -194,7 +194,7 @@ Lui donner volontairement un faux rôle et voir s’il vous détecte est un exce
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
 • Tout le monde ne voudra pas se révéler à vous.<br>
 Les joueurs maléfiques seront parmi eux : avoir un bluff convaincant dès le premier jour peut être difficile, surtout pour un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a>.<br>
-Cependant, les <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> (notamment ceux comme le <a href="./maladroit.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maladroit</a>) et des rôles comme l’<a href="./oracle.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Oracle</a> ou le <a href="./crieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Crieur public</a> seront également réticents, car ils essaieront d’éviter d’attirer l’attention du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>.<br>
+Cependant, les <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> (notamment ceux comme le <a href="./maladroit.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maladroit</a>) et des rôles comme l’<a href="./oracle.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Oracle</a> ou le <a href="./crieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Crieur public</a> seront également réticents, car ils essaieront d’éviter d’attirer l’attention du <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>.<br>
 Il est légitime de se méfier de toute personne qui ne partage rien, mais ne la condamnez pas automatiquement pour autant.
 </p>
 
@@ -261,7 +261,7 @@ Bien sûr, dans <a href="../sv.html" style="color:#d67bff; font-weight:bold; tex
   🧞 Jinxes liés
 </h2>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
+<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
 
   <!-- CANNIBALE -->
   <li>
