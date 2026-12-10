@@ -172,7 +172,7 @@ Lorsque vous bluffez le <strong>Sage</strong>, il y a quelques éléments à gar
 • Le pouvoir du <strong>Sage</strong> ne devient pertinent qu’à sa mort, et il est incroyablement puissant.<br>
 Si vous comptez mener un bluff de <strong>Sage</strong> jusqu’au bout, vous devez être prêt à mourir.<br>
 Cela en vaut la peine : si l’équipe du Bien vous croit, elle passera deux jours à exécuter les personnes que vous accusez, au lieu de votre <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> !<br>
-Cela peut être particulièrement efficace si vous êtes un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a>, qui peut mourir de façon inattendue en ciblant un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, ou si une <a href="./pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> provoque des morts maléfiques aléatoires.
+Cela peut être particulièrement efficace si vous êtes un <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a>, qui peut mourir de façon inattendue en ciblant un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, ou si une <a href="./pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> provoque des morts maléfiques aléatoires.
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -194,14 +194,14 @@ Vos informations confuses seront alors reconnues comme fausses, mais l’équipe
   🧞 Jinxes liés
 </h2>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
+<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
 
   <!-- LEVIATHAN -->
   <li>
     🧞
     <img src="../images/Icon_leviathan.png" alt="Leviathan" width="24" style="vertical-align:middle; border-radius:6px; margin-right:4px;">
     <a href="../roles_experimentaux/leviathan.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Leviathan</a> :
-    Chaque nuit, le <span style="color:#d45b5b; font-weight:bold;">Leviathan</span> choisit un joueur bon vivant (différent des nuits précédentes) : un <span style="color:#4ea3ff; font-weight:bold;">Sage</span> ainsi choisi utilise sa capacité mais <strong>ne meurt pas</strong>.
+    Chaque nuit, le <span style="color:#d45b5b; font-weight:bold;">Leviathan</span> choisit un joueur bon en vie (différent des nuits précédentes) : un <span style="color:#4ea3ff; font-weight:bold;">Sage</span> ainsi choisi utilise sa capacité mais <strong>ne meurt pas</strong>.
   </li>
 
   <!-- RECLUS -->
@@ -209,7 +209,7 @@ Vos informations confuses seront alors reconnues comme fausses, mais l’équipe
     🧞
     <img src="../images/Icon_recluse-1.png" alt="Reclus" width="24" style="vertical-align:middle; border-radius:6px; margin-right:4px;">
     <a href="../tb_roles/reclus.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Recluse</a> :
-    La <span style="color:#4ea3ff; font-weight:bold;">Recluse</span> peut s’enregistrer comme le <span style="color:#d45b5b; font-weight:bold;">Démon</span> pour le <span style="color:#4ea3ff; font-weight:bold;">Sage</span>.
+    La <span style="color:#4ea3ff; font-weight:bold;">Recluse</span> pourrait apparaître comme le <span style="color:#d45b5b; font-weight:bold;">Démon</span> pour le <span style="color:#4ea3ff; font-weight:bold;">Sage</span>.
   </li>
 
   <!-- RIOT -->
@@ -217,7 +217,7 @@ Vos informations confuses seront alors reconnues comme fausses, mais l’équipe
     🧞
     <img src="../images/Icon_riot.png" alt="Riot" width="24" style="vertical-align:middle; border-radius:6px; margin-right:4px;">
     <a href="../roles_experimentaux/riot.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Émeute</a> :
-    Chaque nuit, l’<span style="color:#d45b5b; font-weight:bold;">Émeute</span> choisit un joueur bon vivant (différent des nuits précédentes) : un <span style="color:#4ea3ff; font-weight:bold;">Sage</span> ainsi choisi utilise sa capacité mais <strong>ne meurt pas</strong>.
+    Chaque nuit, l’<span style="color:#d45b5b; font-weight:bold;">Émeute</span> choisit un joueur bon en vie (différent des nuits précédentes) : un <span style="color:#4ea3ff; font-weight:bold;">Sage</span> ainsi choisi utilise sa capacité mais <strong>ne meurt pas</strong>.
   </li>
 
 </ul>
