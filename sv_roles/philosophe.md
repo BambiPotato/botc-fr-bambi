@@ -124,7 +124,7 @@ Instructions au Conteur
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
 <li style="margin-bottom:14px;">
     Chaque nuit, réveillez le Philosophe.<br>
-    Il fait non de la tête ou désigne n’importe quelle icône de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> sur sa fiche de rôles.<br>
+    Il fait non de la tête ou désigne n’importe quelle icône de <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> ou de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> sur sa fiche de rôles.<br>
     Le Philosophe se rendort.
   </li>
 
@@ -250,12 +250,12 @@ Instructions au Conteur
   </li>
 
   <li style="margin-bottom:14px;">
-    Vous pouvez également choisir un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, comme le <a href="./barbier.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Barbier</a> ou le <a href="./maladroit.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maladroit</a>.<br>
+    Vous pouvez également choisir un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, comme le <a href="./barbier.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Barbier</a> ou le <a href="./maladroit.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Maladroit</a>.<br>
     Ce n’est pas aussi puissant que de devenir un <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a>, mais il existe quelques raisons pour lesquelles cela peut être utile :
   </li>
 
   <li style="margin-bottom:14px;">
-    Vous rendez ivre un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> déjà en jeu.<br>
+    Vous rendez ivre un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> déjà en jeu.<br>
     Si vous pensez que le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> pourrait cibler une <a href="./dulcinee.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Dulcinée</a>, par exemple, vous pouvez vous transformer et la rendre ivre.<br>
     Ainsi, au moment où sa capacité devrait normalement s’activer, elle est ivre et inoffensive.
   </li>
@@ -276,7 +276,7 @@ Instructions au Conteur
     Choisir une capacité plus tard dans la partie est plus risqué, mais vous permet de faire un choix plus réfléchi sur le rôle que vous allez devenir.<br>
     Vous aurez une meilleure idée des rôles en jeu, du type de Mal que vous affrontez, et du rôle qui renforcerait le plus efficacement la position de l’équipe du Bien.<br>
     Par exemple, si vous soupçonnez un <a href="./vigormortis.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Vigormortis</a>, choisissez l’<a href="./oracle.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Oracle</a>.<br>
-    Si vous êtes confronté à une situation compliquée avec la <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a>, choisissez peut-être la <a href="./couturiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Couturière</a>.<br>
+    Si vous êtes confronté à une situation compliquée avec la <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a>, choisissez peut-être la <a href="./couturiere.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Couturière</a>.<br>
     Vous avez simplement besoin d’une réponse claire ?<br>
     Choisissez l’<a href="./artiste.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Artiste</a> !
   </li>
@@ -302,7 +302,7 @@ Instructions au Conteur
     Parfois, il peut être préférable de choisir volontairement la capacité d’un rôle déjà en jeu.<br>
     Cela garantit que les informations de ce rôle entreront dans la partie, même si le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> tue l’un de vous.<br>
     Cela signifie aussi que l’équipe du Bien aura moins intérêt à vous exécuter.<br>
-    Par exemple, si une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a> est en jeu et que vous craignez que le <a href="./crieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Crieur public</a> ne survive pas à la nuit, vous pouvez vous approprier sa capacité.<br>
+    Par exemple, si une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a> est en jeu et que vous craignez que le <a href="./crieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Crieur public</a> ne survive pas à la nuit, vous pouvez vous approprier sa capacité.<br>
     L’équipe du Bien apprendra toujours si un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> a nommé, puisque si vous mourez cette nuit, le <a href="./crieur.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Crieur public</a> d’origine recevra l’information.<br>
     Tout le monde y gagne.
   </li>
