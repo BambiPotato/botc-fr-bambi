@@ -218,13 +218,13 @@ Mention figurant sur les fiches de rôles et les jetons. Un rôle portant la men
 <h2 id="m">🅼 M</h2>
 
 **Maléfique / Mal**  
-Alignement maléfique. Les <a href="./sbires.html" style="color:red; font-weight:bold; text-decoration:none;">Sbires</a> et les <a href="./demons.html" style="color:red; font-weight:bold; text-decoration:none;">Démons</a> (rôles rouges) commencent maléfiques. Le Mal gagne lorsqu’il ne reste plus que deux joueurs en vie, sans compter les Voyageurs.
+Alignement maléfique. Les <a href="./sbires.html" style="color:red; font-weight:bold; text-decoration:none;">Sbires</a> et les <a href="./demons.html" style="color:red; font-weight:bold; text-decoration:none;">Démons</a> (rôles rouges) commencent maléfiques. <br> Le Mal gagne lorsqu’il ne reste plus que deux joueurs en vie, sans compter les Voyageurs.
 
 **Marginal**  
-Type de rôle qui commence bon. Les <a href="./etrangers.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginaux</a> possèdent des capacités défavorables à l’équipe du Bien. Leur nombre en jeu est indiqué sur la fiche des Voyageurs.
+Type de rôle qui commence bon. Les <a href="./marginaux.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginaux</a> possèdent des capacités défavorables à l’équipe du Bien. Leur nombre en jeu est indiqué sur la fiche des Voyageurs.
 
 **Module**  
-Un scénario de BLOOD ON THE CLOCKTOWER comprenant des jetons, des fiches de rôles et un almanach des rôles. Par exemple : <a href="./trouble_brewing.html" style="color:#b58b52; text-decoration:none;">TROUBLE BREWING</a>, <a href="./bmr.html" style="color:#ffa64d; text-decoration:none;">BAD MOON RISING</a>, <a href="./sv.html" style="color:#d67bff; text-decoration:none;">SECTS & VIOLETS</a>. Chaque module possède son propre thème, son ton et ses axes stratégiques.
+Un scénario de BLOOD ON THE CLOCKTOWER comprenant des jetons, des fiches de rôles et un almanach des rôles. <br> Par exemple : <a href="./trouble_brewing.html" style="color:#b58b52; text-decoration:none;">TROUBLE BREWING</a>, <a href="./bmr.html" style="color:#ffa64d; text-decoration:none;">BAD MOON RISING</a>, <a href="./sv.html" style="color:#d67bff; text-decoration:none;">SECTS & VIOLETS</a>. <br> Chaque module possède son propre thème, son ton et ses axes stratégiques.
 
 **Mort**  
 Un joueur qui n’est plus en vie. Un joueur mort ne peut voter qu’une seule fois pour le reste de la partie. Lorsqu’il meurt, son jeton de vie est retourné, il reçoit un jeton de vote, un linceul est placé dans le Grimoire, sa capacité est immédiatement perdue et tous ses effets persistants prennent fin.
@@ -320,7 +320,7 @@ Le joueur qui a actuellement suffisamment de votes pour être exécuté et plus 
 Jeton rectangulaire fournissant une information, parfois montré aux joueurs la nuit.
 
 **Type**  
-Catégorie à laquelle appartient un rôle : <a href="./villageois.html" style="color:blue; font-weight:bold; text-decoration:none;">Villageois</a>, <a href="./etrangers.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginal</a>, <a href="./sbires.html" style="color:red; font-weight:bold; text-decoration:none;">Sbire</a>, <a href="./demons.html" style="color:red; font-weight:bold; text-decoration:none;">Démon</a>, <a href="./voyageurs/voyageurs.html" style="color:purple; font-weight:bold; text-decoration:none;">Voyageur</a> ou <a href="./legendaires.html" style="color:#b58b52; font-weight:bold; text-decoration:none;">Légendaire</a>.
+Catégorie à laquelle appartient un rôle : <a href="./villageois.html" style="color:blue; font-weight:bold; text-decoration:none;">Villageois</a>, <a href="./marginaux.html" style="color:blue; font-weight:bold; text-decoration:none;">Marginal</a>, <a href="./sbires.html" style="color:red; font-weight:bold; text-decoration:none;">Sbire</a>, <a href="./demons.html" style="color:red; font-weight:bold; text-decoration:none;">Démon</a>, <a href="./voyageurs/voyageurs.html" style="color:purple; font-weight:bold; text-decoration:none;">Voyageur</a> ou <a href="./legendaires.html" style="color:#b58b52; font-weight:bold; text-decoration:none;">Légendaire</a>.
 
 ---
 
