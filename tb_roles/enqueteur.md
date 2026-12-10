@@ -135,7 +135,7 @@ Retirez les jetons du Détective quand vous le souhaitez.
 
 - Au lieu de révéler publiquement vos informations, confiez-les secrètement à d’autres membres du village. <br> Quelqu’un d’autre peut avoir des informations qui innocentent ou condamnent l’une de vos cibles, et il peut être plus facile de le convaincre de vous dire ce qu’il sait en privé.
 
-- Si vous apprenez qu’une [<span style="color:red">Femme Écarlate</span>](femmeecarlate.md) ou un [<span style="color:red">Empoisonneur</span>] est en jeu, il devient d’autant plus important de les exécuter dès que possible ! Ils ont de puissantes capacités qui peuvent continuer à perturber l’équipe du Bien aussi longtemps qu’ils sont en jeu.
+- Si vous apprenez qu’une [<span style="color:red">Femme écarlate</span>](femmeecarlate.md) ou un [<span style="color:red">Empoisonneur</span>] est en jeu, il devient d’autant plus important de les exécuter dès que possible ! Ils ont de puissantes capacités qui peuvent continuer à perturber l’équipe du Bien aussi longtemps qu’ils sont en jeu.
 
 - Tous les Sbires sont dangereux. Même si vous apprenez qu’un [<span style="color:red">Baron</span>](baron.md) ou une [<span style="color:red">Espionne</span>](espion.md) est en jeu, il reste important de les exécuter. Même si cela ne les empêche pas d’affecter mécaniquement la partie, ils conservent toujours leur pouvoir de vote et de nomination, et peuvent même finir par devenir le [<span style="color:red">Diablotin </span>](diablotin.md) !
 
