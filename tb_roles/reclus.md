@@ -31,7 +31,7 @@ image: /images/Icon_recluse-1.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
       Marginal
     </a>
   </li>
@@ -91,7 +91,7 @@ Lorsque l’alignement de la Recluse est détecté, le Conteur choisit si la Rec
 Lorsque la Recluse est ciblée par une capacité qui affecte un <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> ou un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> en particulier, le Conteur choisit si la Recluse apparaît comme ce <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> ou ce <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a>.
 </li>
 <li><br> 
-La Recluse peut apparaître comme un joueur bon ou maléfique, ou comme un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> ou un <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>, et ce pendant la même nuit. Le Conteur choisit ce qui est le plus intéressant.
+La Recluse peut apparaître comme un joueur bon ou maléfique, ou comme un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>, un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> ou un <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>, et ce pendant la même nuit. Le Conteur choisit ce qui est le plus intéressant.
 </li>
 <li><br> 
 Une Recluse qui apparaît comme un <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> ou un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> particulier ne dispose pas de la capacité de ce rôle.<br>
@@ -120,7 +120,7 @@ Instructions au Conteur
   
 - L’**[Empathe](./empathique.md)** est voisin de la Recluse et du **[Moine](./moine.md)**. Il apprend « 1 » la première nuit, puis « 0 » la suivante. 
 
-- Le **[Détective](./enqueteur.md)** apprend que la Recluse ou le **[Saint](./saint.md)** est la **[<span style="color:red">Femme Écarlate</span>](femmeecarlate.md)**. 
+- Le **[Détective](./enqueteur.md)** apprend que la Recluse ou le **[Saint](./saint.md)** est la **[<span style="color:red">Femme écarlate</span>](femmeecarlate.md)**. 
 
 - La Recluse est exécutée. Le **[Fossoyeur](./croquemort.md)** apprend que c’était le **[<span style="color:red">Diablotin</span>](imp.md)**. 
 
@@ -144,7 +144,7 @@ Instructions au Conteur
 
   <li style="margin-bottom:14px;">
     Vous pouvez aussi rester silencieux sur votre rôle jusqu’au dernier jour.<br>
-    Si vous parvenez à comprendre quels autres joueurs sont des <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, ou comme quels rôles vous avez été faussement considérée (espérons pas trop souvent), alors vous pourrez peut-être convaincre le groupe que vous êtes réellement une Marginale.<br>
+    Si vous parvenez à comprendre quels autres joueurs sont des <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, ou comme quels rôles vous avez été faussement considérée (espérons pas trop souvent), alors vous pourrez peut-être convaincre le groupe que vous êtes réellement une Marginale.<br>
     Comme l’équipe du Bien voudra souvent tuer une Recluse, et que ce n’est pas bénéfique pour l’équipe dans son ensemble, rester en vie par tous les moyens nécessaires est une bonne façon de gagner.
   </li>
 
@@ -205,7 +205,7 @@ Instructions au Conteur
 
   <li style="margin-bottom:14px;">
     Soyez aussi utile que possible à l’équipe du Bien.<br>
-    Dites-leur tôt que vous êtes la Recluse et soyez proactive pour trouver les autres <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, éviter que les informations soient confuses, etc.<br>
+    Dites-leur tôt que vous êtes la Recluse et soyez proactive pour trouver les autres <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>, éviter que les informations soient confuses, etc.<br>
     S’ils vous croient bonne, ils auront intérêt à vous garder en vie, même si vous semblez perturber leurs capacités.
   </li>
 
@@ -224,7 +224,7 @@ Instructions au Conteur
   </li>
 
   <li style="margin-bottom:14px;">
-    Revendiquer un <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> peut masquer la présence d’un <a href="./ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a>, et peut-être suggérer l’existence d’un <a href="./baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a>.
+    Revendiquer un <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a> peut masquer la présence d’un <a href="./ivrogne.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Ivrogne</a>, et peut-être suggérer l’existence d’un <a href="./baron.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Baron</a>.
   </li>
 
 </ul>
@@ -255,6 +255,6 @@ Instructions au Conteur
 <ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
   <li> <a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
   <li> <a href="../trouble_brewing.html" style="color:#b58b52; font-weight:bold; text-decoration:none;">Trouble Brewing</a></li>
-  <li> <a href="../etrangers.html" style="color:blue; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
+  <li> <a href="../marginaux.html" style="color:blue; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
 </ul>
 
