@@ -28,7 +28,7 @@ image: /images/Icon_saint.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
   </li>
   <li><strong>Artiste :</strong> Aidan Roberts</li>
   <li>
@@ -109,7 +109,7 @@ Dans d'autres modules, certains rôles peuvent changer d'alignement. Si un Saint
 
   <li>Le <strong><a href="./imp.html" style="text-decoration:none;"><span style="color:red">Diablotin</span></a></strong> est nommé et les joueurs votent. Le <strong><a href="../voyageurs/gunslinger.html" style="text-decoration:none;"><span style="color:purple">Franc-tireur</span></a></strong> tue le Saint pendant la journée ; le Saint <strong>meurt</strong>, <strong>mais la partie continue</strong> (ce n’est pas une exécution mais une mort).</li>
 
-  <li><strong>Le Saint</strong> est « exécuté », mais l’effet du <strong><a href="../voyageurs/scapegoat.html" style="text-decoration:none;"><span style="color:purple">Bouc Émissaire</span></a></strong> se déclenche : c’est le <strong><a href="../voyageurs/scapegoat.html" style="text-decoration:none;"><span style="color:purple">Bouc Émissaire</span></a></strong> qui meurt <strong>à la place du Saint</strong>. <strong>Le Saint n’est pas mort</strong>, donc <strong>la partie continue</strong>.</li>
+  <li><strong>Le Saint</strong> est « exécuté », mais l’effet du <strong><a href="../voyageurs/scapegoat.html" style="text-decoration:none;"><span style="color:purple">Bouc émissaire</span></a></strong> se déclenche : c’est le <strong><a href="../voyageurs/scapegoat.html" style="text-decoration:none;"><span style="color:purple">Bouc Émissaire</span></a></strong> qui meurt <strong>à la place du Saint</strong>. <strong>Le Saint n’est pas mort</strong>, donc <strong>la partie continue</strong>.</li>
 </ul>
 
 
@@ -276,5 +276,5 @@ est en jeu.</li>
 <ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
   <li><a href="/botc-fr-bambi/" style="color:#f5f5f5; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
   <li><a href="../trouble_brewing.html" style="color:#b58b52; font-weight:bold; text-decoration:none;">Trouble Brewing</a></li>
-  <li><a href="../etrangers.html" style="color:blue; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
+  <li><a href="../marginaux.html" style="color:blue; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
 </ul>
