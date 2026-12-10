@@ -5,6 +5,7 @@ description: "Si le Démon vous tue, vous apprenez qu’il est parmi 2 joueurs."
 image: /images/Icon_sage.png
 ---
 
+
 <!-- 🔷 Logo en haut à gauche -->
 <p align="left">
   <a href="/botc-fr-bambi/">
