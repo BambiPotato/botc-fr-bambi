@@ -1343,55 +1343,65 @@ table.roles-grid{ border-spacing:14px; }
   </p>
 
   <ul style="color:#e0c99d; font-size:18px; line-height:1.9; margin-left:20px;">
-    <li>
-      <strong>Paris 1<sup>er</sup> :</strong> 
-      <a href="https://dernierbar.com/pages/paris"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-        Dernier Bar avant la Fin du Monde
-      </a>
-      (avec 
-      <a href="https://discord.gg/tGDVmZfZpE"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#7289da; font-weight:bold; text-decoration:underline;">
-        Bambi
-      </a> 
-      en association avec la Meute 🐺)
-    </li>
-    <li>
-      <strong>Paris 6<sup>e</sup> :</strong> 
-      <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-        Les Caves Alliées
-      </a>
-    </li>
-    <li>
-      <strong>Paris 15<sup>e</sup> :</strong> 
-      <a href="https://from-scratch-meet.com/evenements.html"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-        From Scratch
-      </a>
-      (avec Tony de la Meute 🐺)
-    </li>
-    <li>
-      <strong>Nantes :</strong> 
-      <a href="https://www.meetup.com/blood-on-the-clocktower-nantes/"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-       Meetup 
-      </a>
-    </li>
-    <li>
-      <strong>Toulouse :</strong> 
-      <a href="https://discord.gg/J9GaUV9B9n"
-         target="_blank" rel="noopener noreferrer"
-         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-        Avec Katie (Board Game Siren)
-      </a>
-    </li>
-  </ul>
+  <li>
+    <strong>Paris 1<sup>er</sup> :</strong> 
+    <a href="https://dernierbar.com/pages/paris"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      Dernier Bar avant la Fin du Monde
+    </a>
+    (avec 
+    <a href="https://discord.gg/tGDVmZfZpE"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#7289da; font-weight:bold; text-decoration:underline;">
+      Bambi
+    </a> 
+    en association avec 
+    <a href="https://discord.gg/F7jQrtNEFF"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#7289da; font-weight:bold; text-decoration:underline;">
+      La Meute 🐺
+    </a>)
+  </li>
+  <li>
+    <strong>Paris 6<sup>e</sup> :</strong> 
+    <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      Les Caves Alliées
+    </a>
+  </li>
+  <li>
+    <strong>Paris 15<sup>e</sup> :</strong> 
+    <a href="https://from-scratch-meet.com/evenements.html"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      From Scratch
+    </a> 
+    (avec Tony de 
+    <a href="https://discord.gg/F7jQrtNEFF"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#7289da; font-weight:bold; text-decoration:underline;">
+      La Meute 🐺
+    </a>)
+  </li>
+  <li>
+    <strong>Nantes :</strong> 
+    <a href="https://www.meetup.com/blood-on-the-clocktower-nantes/"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      Meetup
+    </a>
+  </li>
+  <li>
+    <strong>Toulouse :</strong> 
+    <a href="https://discord.gg/J9GaUV9B9n"
+       target="_blank" rel="noopener noreferrer"
+       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+      Avec Katie (Board Game Siren)
+    </a>
+  </li>
+</ul>
 
 </div>
 
