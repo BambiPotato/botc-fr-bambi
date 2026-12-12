@@ -1322,59 +1322,80 @@ table.roles-grid{ border-spacing:14px; }
 
 <div style="text-align:left; margin-top:40px; line-height:1.8; border:1px solid rgba(212,167,106,0.3); border-radius:10px; padding:25px; box-shadow:0 0 12px rgba(0,0,0,0.4); background-color:rgba(0,0,0,0.45);">
 
-  <h2 style="color:#d4a76a; font-size:18px; font-weight:bold; text-shadow:1px 1px 4px #000;">
+  <h2 style="color:#d4a76a; font-size:22px; font-weight:bold; text-shadow:1px 1px 4px #000; margin-top:0;">
     Jouer en personne ou en ligne ?
   </h2>
 
-  <p style="font-size:16px; color:#e0c99d;">
+  <p style="font-size:18px; color:#e0c99d;">
     Que vous découvriez <em>Blood on the Clocktower</em> autour d’une table ou à distance,  
-    ce wiki est là pour vous aider à créer des parties passionnantes, accessibles et équilibrées.
+    ce wiki est là pour vous aider à organiser des parties passionnantes, accessibles et équilibrées.
   </p>
 
-  <p style="font-size:16px; color:#e0c99d;">
+  <p style="font-size:18px; color:#e0c99d;">
     Chaque communauté, qu’elle soit locale ou en ligne, est encouragée à jouer dans un
     <span style="color:#d4a76a; font-weight:bold;">cadre bienveillant, respectueux et sain</span>,  
-    où l’amusement, la confiance et l’inclusivité passent toujours avant la compétition.
+    où le plaisir de jeu, la confiance et l’inclusivité priment toujours sur la compétition.
   </p>
 
-  <p style="font-size:16px; color:#e0c99d;">
-    Si vous souhaitez jouer en personne, dans un <span style="color:#d4a76a; font-weight:bold;">cadre bienveillant</span>,  
+  <p style="font-size:18px; color:#e0c99d;">
+    Si vous souhaitez jouer en personne dans cette ambiance conviviale,  
     plusieurs groupes francophones organisent régulièrement des parties :
   </p>
 
- <ul style="color:#e0c99d; font-size:16px; line-height:1.7; margin-left:30px;">
-  <li>
-    <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
-       target="_blank" rel="noopener noreferrer"
-       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-      Blood on the Clocktower Paris Meetup
-    </a>
-  </li>
-  <li>
-    <a href="https://www.meetup.com/blood-on-the-clocktower-nantes/"
-       target="_blank" rel="noopener noreferrer"
-       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-      Blood on the Clocktower Nantes Meetup
-    </a>
-  </li>
-  <li>
-    <a href="https://discord.gg/J9GaUV9B9n"
-       target="_blank" rel="noopener noreferrer"
-       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-      Toulouse avec Board Game Siren
-    </a>
-  </li>
-  <li>
-    <a href="https://www.meetup.com/the-brain-academy-botc-jeux-de-societe-escape-sorties-sports/"
-       target="_blank" rel="noopener noreferrer"
-       style="color:#ffb84d; font-weight:bold; text-decoration:none;">
-      Blood on the Clocktower Lyon Meetup
-    </a>
-  </li>
-</ul>
+  <ul style="color:#e0c99d; font-size:18px; line-height:1.9; margin-left:20px;">
+    <li>
+      <strong>Paris 1<sup>er</sup> :</strong> 
+      <a href="https://dernierbar.com/pages/paris"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+        Dernier Bar avant la Fin du Monde
+      </a>
+      (avec 
+      <a href="https://discord.gg/tGDVmZfZpE"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#7289da; font-weight:bold; text-decoration:underline;">
+        Bambi
+      </a> 
+      en association avec la Meute 🐺)
+    </li>
+    <li>
+      <strong>Paris 6<sup>e</sup> :</strong> 
+      <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+        Les Caves Alliées
+      </a>
+    </li>
+    <li>
+      <strong>Paris 15<sup>e</sup> :</strong> 
+      <a href="https://from-scratch-meet.com/evenements.html"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+        From Scratch
+      </a>
+      (avec Tony de la Meute 🐺)
+    </li>
+    <li>
+      <strong>Nantes :</strong> 
+      <a href="https://www.meetup.com/blood-on-the-clocktower-nantes/"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+       Meetup 
+      </a>
+    </li>
+    <li>
+      <strong>Toulouse :</strong> 
+      <a href="https://discord.gg/J9GaUV9B9n"
+         target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+        Avec Katie (Board Game Siren)
+      </a>
+    </li>
+  </ul>
 
+</div>
 
-  <!-- Séparation visuelle nette -->
+  <!-- Séparation visuelle nette --> 
   <hr style="margin:22px 0; width:50%; border:1px solid rgba(212,167,106,0.25);">
 
   <p style="font-size:16px; color:#e0c99d; text-align:left; max-width:980px; margin:20px 0 10px 0; line-height:1.7;">
