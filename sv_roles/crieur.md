@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Crieur Public
+title: Crieur public
 description: "Chaque nuit*, vous apprenez si un Sbire a nommé quelqu’un dans la journée."
 image: "/images/Icon_towncrier.png"
 ---
@@ -175,8 +175,8 @@ Essayez de deviner qui la <a href="./sorciere.html" style="color:#d45b5b; font-w
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Si vous êtes confronté à une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a>, vous pouvez faire nommer une seule des deux et obtenir ainsi une lecture sur laquelle est réellement le <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> !<br>
-Assurez-vous simplement de croiser votre information avec celle d’autres <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> et d’écarter les dangers comme le <a href="./vortox.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Vortox</a> ou un dysfonctionnement de votre capacité ; se tromper de <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a>, c’est perdre la partie !
+• Si vous êtes confronté à une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a>, vous pouvez faire nommer une seule des deux et obtenir ainsi une lecture sur laquelle est réellement le <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> !<br>
+Assurez-vous simplement de croiser votre information avec celle d’autres <a href="../villageois.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Villageois</a> et d’écarter les dangers comme le <a href="./vortox.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Vortox</a> ou un dysfonctionnement de votre capacité ; se tromper de <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a>, c’est perdre la partie !
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
@@ -226,14 +226,14 @@ Attention toutefois à ne pas le faire trop tôt, sinon elle pourrait simplement
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-• Vous avez une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a> ?<br>
+• Vous avez une <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a> ?<br>
 Dites au groupe que la jumelle bonne a été détectée par votre capacité !<br>
 Même si les joueurs seront probablement très prudents avant d’exécuter, cela peut être la première étape d’une campagne de discrédit qui pourrait vous mener à une victoire inattendue.
 </p>
 
 <p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
 • Une fois que tous les <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> sont morts, n’accusez pas des joueurs bons d’être <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a>.<br>
-Dans <span style="color:#ffa64d; font-weight:bold;">Sects &amp; Violets</span>, les <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> agissent de manière visible, comme la <a href="./pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> qui change les rôles des joueurs, ou la <a href="./sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a> qui tue les joueurs qui nomment.<br>
+Dans <a href="../sv.html" style="color:#d67bff; font-weight:bold; text-decoration:none;">Sects & Violets</a>, les <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> agissent de manière visible, comme la <a href="./pithag.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Guenaude</a> qui change les rôles des joueurs, ou la <a href="./sorciere.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sorcière</a> qui tue les joueurs qui nomment.<br>
 Si l’équipe du bien a une excellente raison de penser que tous les <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbires</a> sont morts en raison de l’absence d’effets visibles dans la partie, elle regardera avec méfiance tout <strong>Crieur public</strong> qui continue à affirmer qu’un <a href="../sbires.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Sbire</a> est encore vivant.
 </p>
 
