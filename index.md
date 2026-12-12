@@ -1364,7 +1364,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>)
   </li>
   <li>
-    <strong>Paris 6<sup>e</sup> :</strong> 
+    <strong>Paris BotC Meet up<sup>e</sup> :</strong> 
     <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
