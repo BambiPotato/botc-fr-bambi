@@ -321,7 +321,7 @@ Si une <a href="./pithag.html" style="color:#d45b5b; font-weight:bold; text-deco
 
 <h2 style="color:#d45b5b; font-size:22px; margin-top:30px;">🧞 Jinxes liés</h2>
 
-<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
+<ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:00px;">
   <li>
     🧞
     <img src="../images/Icon_plaguedoctor.png" alt="Plague Doctor" width="24"
