@@ -372,7 +372,7 @@ table.roles-grid{ border-spacing:14px; }
 <a href="https://linktr.ee/bambibluepotato" target="_blank" rel="noopener noreferrer" aria-label="Retrouve tous mes liens sur Linktree" data-tooltip="Tous les liens Linktree"><svg viewBox="0 0 24 24"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.741-5.76v10.666h-3.305v-10.666l-5.741 5.76-2.325-2.334 4.229-4.108h-5.937v-3.305h5.908l-4.2-4.005 2.325-2.38 4.005 4.117v-4.627h3.305v4.627z"/></svg></a>
 </div>
 
-<a class="home-cta-discord" href="https://discord.gg/tGDVmZfZpE" target="_blank" rel="noopener noreferrer" data-tooltip="Parties gratuites chaque semaine • Débutants bienvenus" style="color:#ffffff !important;"><span style="color:#ffffff !important;">Jouer gratuitement en ligne →</span></a>
+<a class="home-cta-discord" href="https://discord.gg/tGDVmZfZpE" target="_blank" rel="noopener noreferrer" data-tooltip="Parties gratuites chaque semaine • Débutants bienvenus" style="color:#ffffff !important;"><span style="color:#ffffff !important;">Jouer gratuitement en ligne</span></a>
 </div>
 
 <!-- PAGE D’ACCUEIL - WIKI BOTC FR -->
