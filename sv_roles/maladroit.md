@@ -30,7 +30,7 @@ image: /images/Icon_klutz.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a>
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginal</a>
   </li>
 
   <li>
@@ -153,7 +153,7 @@ Les nouveaux joueurs peuvent avoir du mal à comprendre comment fonctionne ce r�
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
 
   <li style="margin-bottom:14px;">
-    Comme presque tous les <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> de <a href="../sv.html" style="color:#d67bff; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a>, vous devriez éviter de mourir autant que possible.<br>
+    Comme presque tous les <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> de <a href="../sv.html" style="color:#d67bff; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a>, vous devriez éviter de mourir autant que possible.<br>
     Votre capacité est particulièrement dangereuse, puisqu’elle peut mettre fin à la partie si vous faites le mauvais choix, mais elle ne devient un problème que si vous mourez réellement !
   </li>
 
@@ -173,7 +173,7 @@ Les nouveaux joueurs peuvent avoir du mal à comprendre comment fonctionne ce r�
 
   <li style="margin-bottom:14px;">
     Ne choisissez pas des joueurs qui revendiquent le même rôle qu’un autre joueur : dans la plupart des cas, lorsqu’un rôle est revendiqué par deux personnes, l’une des deux est maléfique, ce qui vous donne une chance sur deux de perdre !<br>
-    Cela inclut la <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle Maléfique</a> et sa jumelle bonne, puisqu’il est très difficile de savoir avec certitude laquelle est réellement maléfique.<br>
+    Cela inclut la <a href="./jumeaumalefique.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Jumelle maléfique</a> et sa jumelle bonne, puisqu’il est très difficile de savoir avec certitude laquelle est réellement maléfique.<br>
     Privilégiez plutôt des joueurs revendiquant un rôle unique.
   </li>
 
@@ -193,10 +193,6 @@ Les nouveaux joueurs peuvent avoir du mal à comprendre comment fonctionne ce r�
 <h2 style="color:#4ea3ff;">Bluffer le Maladroit</h2>
 
 ---
-
-<p style="color:#f5f5f5; font-size:18px; line-height:1.7;">
-Lorsque vous bluffez le <strong>Maladroit,</strong> il y a quelques éléments à garder en tête:
-</p>
 
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin:0; padding:0; list-style-position:inside;">
 
@@ -245,8 +241,8 @@ Lorsque vous bluffez le <strong>Maladroit,</strong> il y a quelques éléments �
   <li style="margin-bottom:14px;">
     Révéler que vous êtes le Maladroit alors que vous êtes encore en vie n’est pas idéal, mais il existe quelques situations où cela devient nécessaire.<br>
     Par exemple, vous cherchez simplement à éviter une exécution !<br>
-    Une autre bonne raison est lorsque le nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> révélés publiquement est égal au nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> censés être en jeu : cela donne beaucoup d’informations à l’équipe du Bien sur le type de mal présent dans la partie, et rend ces <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> dignes de confiance.<br>
-    En vous révélant, vous brouillez le récit, rendez tous les <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> plus suspects et introduisez l’idée que le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> pourrait être le <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a>.<br>
+    Une autre bonne raison est lorsque le nombre de <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> révélés publiquement est égal au nombre de <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> censés être en jeu : cela donne beaucoup d’informations à l’équipe du Bien sur le type de mal présent dans la partie, et rend ces <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> dignes de confiance.<br>
+    En vous révélant, vous brouillez le récit, rendez tous les <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Marginaux</a> plus suspects et introduisez l’idée que le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a> pourrait être le <a href="./fanggu.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Fang Gu</a>.<br>
     Enfin, il est généralement préférable de vous <strong>« révéler »</strong> vers la fin de la partie, idéalement lors du dernier jour si l’équipe du Bien ne vous met pas trop la pression : il n’est plus très logique de cacher votre rôle lorsque vous ne craignez plus d’être tué par le <a href="../demons.html" style="color:#d45b5b; font-weight:bold; text-decoration:none;">Démon</a>.
   </li>
 
