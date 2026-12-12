@@ -32,7 +32,7 @@ image: /images/Icon_sweetheart.png
 <ul style="color:#f5f5f5; font-size:18px; line-height:1.7; margin-left:40px;">
   <li>
     <strong>Type :</strong>
-    <a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
+    <a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">
       Marginal
     </a>
   </li>
@@ -219,5 +219,5 @@ Rappelez au groupe que l’un d’eux est ivre dès que vous en avez l’occasio
 <ul style="color:#e0c99d; font-size:18px; line-height:1.7;">
   <li><a href="/botc-fr-bambi/" style="color:#d4a76a; font-weight:bold; text-decoration:none;">Retour à l’accueil</a></li>
   <li><a href="../sv.html" style="color:#d67bff; font-weight:bold; text-decoration:none;">Sects &amp; Violets</a></li>
-  <li><a href="../etrangers.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
+  <li><a href="../marginaux.html" style="color:#4ea3ff; font-weight:bold; text-decoration:none;">Catégorie : Marginaux</a></li>
 </ul>
