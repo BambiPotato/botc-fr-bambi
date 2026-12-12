@@ -1435,10 +1435,8 @@ table.roles-grid{ border-spacing:14px; }
 
 <hr class="explication">
 
-  <p align="left" style="margin-top:30px;">
-    <a href="/botc-fr-bambi/">
-      <img src="images/logogold.png" alt="Accueil BotC FR" width="200">
-    </a>
-  </p>
-
-</div>
+<p align="left" style="margin-top:30px;">
+  <a href="/botc-fr-bambi/">
+    <img src="images/logogold.png" alt="Accueil BotC FR" width="200">
+  </a>
+</p>
