@@ -1342,9 +1342,9 @@ table.roles-grid{ border-spacing:14px; }
     plusieurs groupes francophones organisent régulièrement des parties :
   </p>
 
-  <ul style="color:#e0c99d; font-size:18px; line-height:1.9; margin-left:20px;">
+ <ul style="color:#e0c99d; font-size:18px; line-height:1.9; margin-left:20px;">
   <li>
-    <strong>Paris 1<sup>er</sup> :</strong> 
+    <strong>Paris 1<sup>er</sup></strong> <span style="color:#d4a76a; margin:0 4px;">→</span> 
     <a href="https://dernierbar.com/pages/paris"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
@@ -1364,7 +1364,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>)
   </li>
   <li>
-    <strong>Paris BotC Meet up<sup>e</sup> :</strong> 
+    <strong>Paris BotC Meetup (Paris 6<sup>e</sup>)</strong> <span style="color:#d4a76a; margin:0 4px;">→</span> 
     <a href="https://www.meetup.com/blood-on-the-clocktower-paris/"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
@@ -1372,7 +1372,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>
   </li>
   <li>
-    <strong>Paris 15<sup>e</sup> :</strong> 
+    <strong>Paris 15<sup>e</sup></strong> <span style="color:#d4a76a; margin:0 4px;">→</span> 
     <a href="https://from-scratch-meet.com/evenements.html"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
@@ -1386,7 +1386,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>)
   </li>
   <li>
-    <strong>Nantes :</strong> 
+    <strong>Nantes</strong> <span style="color:#d4a76a; margin:0 4px;">→</span> 
     <a href="https://www.meetup.com/blood-on-the-clocktower-nantes/"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
@@ -1394,7 +1394,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>
   </li>
   <li>
-    <strong>Toulouse :</strong> 
+    <strong>Toulouse</strong> <span style="color:#d4a76a; margin:0 4px;">→</span> 
     <a href="https://discord.gg/J9GaUV9B9n"
        target="_blank" rel="noopener noreferrer"
        style="color:#ffb84d; font-weight:bold; text-decoration:none;">
@@ -1402,6 +1402,7 @@ table.roles-grid{ border-spacing:14px; }
     </a>
   </li>
 </ul>
+
 
 </div>
 
