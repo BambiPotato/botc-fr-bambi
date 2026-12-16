@@ -1156,6 +1156,13 @@ table.roles-grid{ border-spacing:14px; }
       </a>
     </li>
 
+    <li>
+      <a href="https://botc.letshare.fun/?lang=fr" target="_blank" rel="noopener noreferrer"
+         style="color:#ffb84d; font-weight:bold; text-decoration:none;">
+         BOTC Script Tool par Onion – imprimer la fiche des personnages et l’ordre de nuit séparément
+      </a>
+    </li>
+
 
     <li>
       <a href="https://savant.thegrim.gg/" target="_blank"
